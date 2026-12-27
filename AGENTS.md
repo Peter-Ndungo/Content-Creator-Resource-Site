@@ -86,3 +86,22 @@ EOF
 
 Keep it at zero. The dark-ground micro labels (`--muted` on ink) are the usual
 place contrast slips; use rgba(244,238,228,.55) or higher for text under 12px.
+
+## Honesty rules for this prototype
+
+- The masthead, bylines, quotes and figures are invented. Every page footer carries a
+  disclosure line (`.site-foot__note`); do not remove it.
+- Figures in the numbers strip and the article are labelled illustrative. Do not
+  introduce survey counts, sample sizes, awards, reader numbers or "nine years of"
+  claims — there is no research behind them.
+- Interviews are marked as composite portraits, with names changed.
+- Reading times are computed at 225 words per minute from the real body text.
+- One published essay exists (`article.html`). Archive entries without a page must link
+  to `category.html#contents`, which explains that the rest of the issue is not written.
+- Keep cross-page copy distinct: the only strings shared between pages should be chrome
+  (nav, footer, newsletter stamp). Check with a sentence-level diff before committing.
+
+## Known fixes
+
+- `[hidden]{display:none!important}` in `site.css` is required — grid/flex cards ignore
+  the `hidden` attribute otherwise, which silently broke the category filters.
