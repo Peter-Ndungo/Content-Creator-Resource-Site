@@ -201,7 +201,7 @@ h1,h2,h3,h4{font-weight:400;line-height:1;letter-spacing:-.02em}
 }
 .topline .wrap{display:flex;justify-content:space-between;align-items:center;height:34px;gap:20px}
 .topline a:hover{color:var(--champagne)}
-.topline__mid{color:rgba(244,238,228,.38)}
+.topline__mid{color:rgba(244,238,228,.55)}
 .topline__mid b{color:var(--champagne);font-weight:400}
 
 .site-head{

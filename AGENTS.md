@@ -67,3 +67,22 @@ with sync_playwright() as p:
     b.close()
 EOF
 ```
+
+Accessibility check (axe-core, WCAG 2 A/AA):
+
+```sh
+python3 - <<'EOF'
+from playwright.sync_api import sync_playwright
+with sync_playwright() as p:
+    b = p.chromium.launch(executable_path="/usr/bin/chromium", args=["--no-sandbox"])
+    pg = b.new_page(viewport={"width": 1440, "height": 950})
+    pg.goto("http://localhost:12000/index.html", wait_until="networkidle")
+    pg.add_script_tag(url="https://cdn.jsdelivr.net/npm/axe-core@4.10.2/axe.min.js")
+    res = pg.evaluate("async () => await axe.run(document, {runOnly:{type:'tag',values:['wcag2a','wcag2aa']}})")
+    print(len(res["violations"]))
+    b.close()
+EOF
+```
+
+Keep it at zero. The dark-ground micro labels (`--muted` on ink) are the usual
+place contrast slips; use rgba(244,238,228,.55) or higher for text under 12px.

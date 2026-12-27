@@ -282,10 +282,10 @@
 .site-foot .brand{font-size:1.9rem;margin-bottom:1rem}
 .site-foot__blurb{max-width:24rem;font-size:.9rem;line-height:1.65;color:rgba(244,238,228,.5)}
 .site-foot__badge{display:inline-flex;align-items:center;gap:.6em;margin-top:1.4em;border:1px solid rgba(201,169,107,.35);color:var(--champagne);font-family:var(--mono);font-size:.55rem;letter-spacing:.16em;text-transform:uppercase;padding:.55em .8em}
-.foot-col h4{font-family:var(--mono);font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(244,238,228,.4);font-weight:400;margin-bottom:1.1em}
+.foot-col h4{font-family:var(--mono);font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(244,238,228,.58);font-weight:400;margin-bottom:1.1em}
 .foot-col a{display:block;font-size:.9rem;padding:.32em 0;color:rgba(244,238,228,.7);transition:color .2s,padding-left .3s var(--ease)}
 .foot-col a:hover{color:var(--champagne);padding-left:5px}
-.site-foot__mast{border-top:1px solid rgba(244,238,228,.1);padding:clamp(18px,2.4vw,28px) 0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-family:var(--mono);font-size:.56rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(244,238,228,.45)}
+.site-foot__mast{border-top:1px solid rgba(244,238,228,.1);padding:clamp(18px,2.4vw,28px) 0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-family:var(--mono);font-size:.56rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(244,238,228,.6)}
 .site-foot__mast a:hover{color:var(--champagne)}
 .site-foot__word{
   font-family:var(--serif);font-size:clamp(3rem,29vw,26rem);line-height:.9;letter-spacing:-.06em;
