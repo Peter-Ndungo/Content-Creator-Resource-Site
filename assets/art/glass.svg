@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1350" width="1800" height="1350" role="img">
+  <defs>
+    <linearGradient id="glbg" x1=".1" y1="0" x2=".9" y2="1">
+      <stop offset="0" stop-color="#2B1523"/>
+      <stop offset=".5" stop-color="#170C12"/>
+      <stop offset="1" stop-color="#070405"/>
+    </linearGradient>
+    <radialGradient id="glglow" cx=".58" cy=".34" r=".55">
+      <stop offset="0" stop-color="#F2C39A" stop-opacity=".5"/>
+      <stop offset=".45" stop-color="#B25C63" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#B25C63" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gltable" x1="0" y1="0" x2=".1" y2="1">
+      <stop offset="0" stop-color="#4E3229"/>
+      <stop offset=".25" stop-color="#2E1C18"/>
+      <stop offset="1" stop-color="#120A09"/>
+    </linearGradient>
+    <linearGradient id="glglass" x1="0" y1="0" x2="1" y2=".4">
+      <stop offset="0" stop-color="#FFE7C6" stop-opacity=".42"/>
+      <stop offset=".45" stop-color="#D9A47E" stop-opacity=".16"/>
+      <stop offset=".8" stop-color="#8E4C46" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#FFE7C6" stop-opacity=".3"/>
+    </linearGradient>
+    <linearGradient id="glwine" x1="0" y1="0" x2=".8" y2=".3">
+      <stop offset="0" stop-color="#7A1D2C"/>
+      <stop offset=".55" stop-color="#4A0F1C"/>
+      <stop offset="1" stop-color="#28070E"/>
+    </linearGradient>
+    <linearGradient id="glrim" x1="0" y1="0" x2=".2" y2="1">
+      <stop offset="0" stop-color="#FFF0D4" stop-opacity=".95"/>
+      <stop offset=".5" stop-color="#FFD9AC" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#FFD9AC" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glblur" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="30"/></filter>
+    <filter id="glblur2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="glblur3" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.6"/></filter>
+    <filter id="glgrain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="4" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".18"/></feComponentTransfer>
+    </filter>
+    <radialGradient id="glvig" cx=".55" cy=".4" r=".8">
+      <stop offset=".38" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".78"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1800" height="1350" fill="url(#glbg)"/>
+  <rect width="1800" height="1350" fill="url(#glglow)"/>
+
+  <!-- table -->
+  <rect x="0" y="980" width="1800" height="370" fill="url(#gltable)"/>
+  <rect x="0" y="974" width="1800" height="8" fill="#C08F6B" opacity=".65" filter="url(#glblur3)"/>
+  <g filter="url(#glblur)"><ellipse cx="900" cy="1010" rx="520" ry="60" fill="#E8A97C" opacity=".18"/></g>
+
+  <!-- glass of wine -->
+  <g>
+    <!-- cast shadow -->
+    <g filter="url(#glblur2)" opacity=".7">
+      <ellipse cx="1030" cy="1080" rx="260" ry="42" fill="#0A0505"/>
+      <path d="M900 1080 C980 1040 1120 1040 1220 1090 L1180 1150 L880 1150 Z" fill="#0A0505" opacity=".5"/>
+    </g>
+    <!-- bowl -->
+    <path d="M760 470 C742 640 790 760 900 806 C1010 760 1058 640 1040 470 Z" fill="url(#glglass)"/>
+    <path d="M782 590 C800 700 840 760 900 786 C960 760 1000 700 1018 590 C980 620 820 620 782 590 Z" fill="url(#glwine)"/>
+    <ellipse cx="900" cy="590" rx="118" ry="22" fill="#8E2434" opacity=".9"/>
+    <ellipse cx="900" cy="470" rx="140" ry="24" fill="#1D1013"/>
+    <ellipse cx="900" cy="470" rx="140" ry="24" fill="none" stroke="#FFDDB4" stroke-width="3" opacity=".55" filter="url(#glblur3)"/>
+    <!-- stem -->
+    <rect x="890" y="806" width="20" height="190" fill="url(#glglass)"/>
+    <rect x="890" y="806" width="20" height="190" fill="none" stroke="#FFE9C8" stroke-opacity=".35" stroke-width="2"/>
+    <!-- base -->
+    <ellipse cx="900" cy="1006" rx="132" ry="26" fill="#2A1A17"/>
+    <ellipse cx="900" cy="1002" rx="132" ry="26" fill="none" stroke="#FFE0B8" stroke-width="4" opacity=".45" filter="url(#glblur3)"/>
+    <ellipse cx="900" cy="1002" rx="90" ry="16" fill="#4A2B22" opacity=".5"/>
+    <!-- highlights -->
+    <path d="M792 500 C772 630 800 720 850 768" fill="none" stroke="url(#glrim)" stroke-width="10" filter="url(#glblur2)" opacity=".95"/>
+    <path d="M1012 512 C1030 640 1006 720 962 764" fill="none" stroke="url(#glrim)" stroke-width="5" filter="url(#glblur2)" opacity=".7"/>
+    <path d="M900 812 L900 990" stroke="#FFE9C8" stroke-opacity=".5" stroke-width="4" filter="url(#glblur3)"/>
+    <ellipse cx="860" cy="640" rx="18" ry="46" fill="#FFDCB4" opacity=".22" filter="url(#glblur2)"/>
+  </g>
+
+  <!-- small dish and a ring of light -->
+  <g filter="url(#glblur3)">
+    <ellipse cx="1290" cy="1020" rx="110" ry="26" fill="#20120F"/>
+    <ellipse cx="1290" cy="1012" rx="110" ry="26" fill="#3B241D"/>
+    <ellipse cx="1290" cy="1008" rx="86" ry="18" fill="#1B100E"/>
+    <ellipse cx="1290" cy="1006" rx="86" ry="18" fill="none" stroke="#FFDCB4" stroke-opacity=".35" stroke-width="2"/>
+  </g>
+
+  <g filter="url(#glblur)" opacity=".5">
+    <ellipse cx="760" cy="300" rx="300" ry="180" fill="#FFD8AE" opacity=".22"/>
+  </g>
+
+  <rect width="1800" height="1350" fill="url(#glvig)"/>
+  <rect width="1800" height="1350" filter="url(#glgrain)" style="mix-blend-mode:overlay" opacity=".55"/>
+</svg>

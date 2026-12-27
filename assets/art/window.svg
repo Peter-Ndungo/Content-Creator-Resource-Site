@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1250" width="1000" height="1250" role="img">
+  <defs>
+    <linearGradient id="wbg" x1=".1" y1="0" x2=".85" y2="1">
+      <stop offset="0" stop-color="#2E1828"/>
+      <stop offset=".45" stop-color="#190D14"/>
+      <stop offset="1" stop-color="#070405"/>
+    </linearGradient>
+    <radialGradient id="wglow" cx=".68" cy=".2" r=".62">
+      <stop offset="0" stop-color="#E6AB80" stop-opacity=".4"/>
+      <stop offset=".5" stop-color="#A14E5C" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#A14E5C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wband" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F6D2A8" stop-opacity="0"/>
+      <stop offset=".3" stop-color="#F6D2A8" stop-opacity=".7"/>
+      <stop offset=".72" stop-color="#E7AE85" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#E7AE85" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wrim" x1="0" y1="0" x2=".4" y2="1">
+      <stop offset="0" stop-color="#FFDCB2" stop-opacity=".05"/>
+      <stop offset=".3" stop-color="#FFDCB2" stop-opacity=".95"/>
+      <stop offset=".78" stop-color="#F3B68D" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#F3B68D" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wskin" x1="1" y1="0" x2="0" y2=".8">
+      <stop offset="0" stop-color="#E8A87C" stop-opacity=".45"/>
+      <stop offset=".55" stop-color="#A85B63" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#A85B63" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wshaft" x1=".2" y1="0" x2=".9" y2="1">
+      <stop offset="0" stop-color="#FFE3C2" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#FFE3C2" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="wsoft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="22"/></filter>
+    <filter id="wsoft2" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="4.5"/></filter>
+    <filter id="wgrain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="4" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".2"/></feComponentTransfer>
+    </filter>
+    <radialGradient id="wvig" cx=".5" cy=".42" r=".8">
+      <stop offset=".42" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".72"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1000" height="1250" fill="url(#wbg)"/>
+  <rect width="1000" height="1250" fill="url(#wglow)"/>
+
+  <g transform="rotate(-11 500 640)" opacity=".52">
+    <g filter="url(#wsoft2)">
+      <rect x="-300" y="250" width="1600" height="22" fill="url(#wband)" opacity=".85"/>
+      <rect x="-300" y="318" width="1600" height="10" fill="url(#wband)" opacity=".55"/>
+      <rect x="-300" y="372" width="1600" height="30" fill="url(#wband)" opacity=".58"/>
+      <rect x="-300" y="452" width="1600" height="9" fill="url(#wband)" opacity=".7"/>
+      <rect x="-300" y="502" width="1600" height="24" fill="url(#wband)" opacity=".4"/>
+      <rect x="-300" y="582" width="1600" height="8" fill="url(#wband)" opacity=".58"/>
+      <rect x="-300" y="634" width="1600" height="34" fill="url(#wband)" opacity=".32"/>
+      <rect x="-300" y="726" width="1600" height="12" fill="url(#wband)" opacity=".48"/>
+      <rect x="-300" y="786" width="1600" height="8" fill="url(#wband)" opacity=".56"/>
+      <rect x="-300" y="844" width="1600" height="28" fill="url(#wband)" opacity=".26"/>
+      <rect x="-300" y="934" width="1600" height="12" fill="url(#wband)" opacity=".42"/>
+      <rect x="-300" y="998" width="1600" height="22" fill="url(#wband)" opacity=".2"/>
+      <rect x="-300" y="1090" width="1600" height="10" fill="url(#wband)" opacity=".32"/>
+    </g>
+  </g>
+
+  <!-- figure from behind: knot, nape, sloping shoulders -->
+  <g>
+    <ellipse cx="590" cy="455" rx="130" ry="158" fill="#0B0708"/>
+    <ellipse cx="590" cy="588" rx="76" ry="66" fill="#0B0708"/>
+    <path d="M545 590 L545 790 C545 800 556 806 590 806 C624 806 635 800 635 790 L635 590 Z" fill="#0A0708"/>
+    <path d="M250 1250 C262 1080 300 950 370 870 C420 812 480 790 545 782 L545 700 L635 700 L635 782 C700 790 760 812 810 870 C880 950 918 1080 930 1250 Z" fill="#0A0708"/>
+  </g>
+
+  <!-- rim light along the right contour -->
+  <g filter="url(#wsoft2)" fill="none" stroke-linecap="round">
+    <path d="M668 315 C706 350 720 405 720 455 C720 520 700 570 660 600 C644 612 638 626 637 660 L637 782" stroke="url(#wrim)" stroke-width="7" opacity=".85"/>
+    <path d="M637 782 C700 792 760 815 810 872 C880 952 918 1080 930 1250" stroke="url(#wrim)" stroke-width="11" opacity=".9"/>
+    <path d="M545 782 C480 792 420 815 370 872 C300 952 262 1080 250 1250" stroke="url(#wrim)" stroke-width="5" opacity=".32"/>
+    <path d="M590 650 C626 650 640 630 648 604" stroke="url(#wrim)" stroke-width="3" opacity=".4"/>
+  </g>
+  <g opacity=".5" filter="url(#wsoft)">
+    <path d="M720 455 C716 545 690 600 640 660 L637 782 C700 792 762 818 812 875 C884 955 920 1090 932 1250 L760 1250 L637 782 Z" fill="url(#wskin)"/>
+    <path d="M545 782 L462 1250 L330 1250 C318 1090 340 960 392 890 C430 840 482 800 545 782 Z" fill="url(#wskin)" opacity=".55"/>
+  </g>
+
+  <rect x="-260" y="-160" width="560" height="1600" fill="url(#wshaft)" transform="rotate(14 200 640)" filter="url(#wsoft)" opacity=".6"/>
+  <rect width="1000" height="1250" fill="url(#wvig)"/>
+  <rect width="1000" height="1250" filter="url(#wgrain)" style="mix-blend-mode:overlay" opacity=".55"/>
+</svg>

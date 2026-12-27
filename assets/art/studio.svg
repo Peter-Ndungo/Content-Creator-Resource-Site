@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1150" width="1800" height="1150" role="img">
+  <defs>
+    <linearGradient id="sbg" x1=".12" y1="0" x2=".9" y2="1">
+      <stop offset="0" stop-color="#F6EBD8"/>
+      <stop offset=".42" stop-color="#E6D5BE"/>
+      <stop offset="1" stop-color="#BCA48B"/>
+    </linearGradient>
+    <linearGradient id="sdesk" x1="0" y1="0" x2=".2" y2="1">
+      <stop offset="0" stop-color="#A47A5F"/>
+      <stop offset=".12" stop-color="#7C5542"/>
+      <stop offset=".55" stop-color="#5A3B2E"/>
+      <stop offset="1" stop-color="#33201A"/>
+    </linearGradient>
+    <linearGradient id="sshaft" x1="0" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#FFFAEC" stop-opacity=".9"/>
+      <stop offset=".5" stop-color="#FFF3DA" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#FFF3DA" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="smug" x1="0" y1="0" x2="1" y2=".5">
+      <stop offset="0" stop-color="#FBF1E0"/>
+      <stop offset=".45" stop-color="#E4CFB4"/>
+      <stop offset="1" stop-color="#A8876B"/>
+    </linearGradient>
+    <linearGradient id="sbook" x1="0" y1="0" x2=".3" y2="1">
+      <stop offset="0" stop-color="#8E2C3E"/>
+      <stop offset="1" stop-color="#4A1320"/>
+    </linearGradient>
+    <linearGradient id="svase" x1="0" y1="0" x2="1" y2=".6">
+      <stop offset="0" stop-color="#B9765F"/>
+      <stop offset=".5" stop-color="#8E4C40"/>
+      <stop offset="1" stop-color="#55251F"/>
+    </linearGradient>
+    <linearGradient id="sphone" x1="0" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#F7DFB9"/>
+      <stop offset=".45" stop-color="#D7A87C"/>
+      <stop offset="1" stop-color="#8C5A45"/>
+    </linearGradient>
+    <radialGradient id="spool" cx=".16" cy=".06" r=".72">
+      <stop offset="0" stop-color="#FFFCF2" stop-opacity=".98"/>
+      <stop offset=".45" stop-color="#FFF4DE" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#FFF4DE" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sblur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="26"/></filter>
+    <filter id="sblur2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="sblur3" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="sgrain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".68" numOctaves="4" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".14"/></feComponentTransfer>
+    </filter>
+    <radialGradient id="svig" cx=".45" cy=".42" r=".82">
+      <stop offset=".45" stop-color="#2B1710" stop-opacity="0"/>
+      <stop offset="1" stop-color="#2B1710" stop-opacity=".46"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1800" height="1150" fill="url(#sbg)"/>
+  <rect width="1800" height="1150" fill="url(#spool)"/>
+
+  <!-- window light and mullion shadows -->
+  <g transform="rotate(-14 460 380)" opacity=".9">
+    <rect x="60" y="-300" width="380" height="1280" fill="url(#sshaft)"/>
+    <rect x="520" y="-300" width="120" height="1280" fill="url(#sshaft)" opacity=".5"/>
+    <g fill="#6B4E3A" opacity=".2" filter="url(#sblur2)">
+      <rect x="448" y="-320" width="20" height="1300"/>
+      <rect x="196" y="-320" width="12" height="1300" opacity=".55"/>
+    </g>
+  </g>
+
+  <!-- desk -->
+  <rect x="0" y="798" width="1800" height="352" fill="url(#sdesk)"/>
+  <rect x="0" y="792" width="1800" height="9" fill="#C39A78" opacity=".85" filter="url(#sblur3)"/>
+  <rect x="0" y="800" width="1800" height="70" fill="#2C1A14" opacity=".28" filter="url(#sblur)"/>
+  <path d="M180 1150 L660 800 L1500 800 L1140 1150 Z" fill="#FFE9C6" opacity=".13" filter="url(#sblur)"/>
+
+  <!-- cast shadows -->
+  <g fill="#241512" opacity=".34" filter="url(#sblur)">
+    <path d="M300 790 L700 790 L620 900 L250 890 Z"/>
+    <path d="M790 790 L920 790 L880 900 L760 890 Z"/>
+    <path d="M1090 790 L1230 790 L1180 930 L1050 910 Z"/>
+  </g>
+
+  <!-- books -->
+  <g filter="url(#sblur3)">
+    <rect x="286" y="744" width="330" height="26" rx="4" fill="#C9A96B"/>
+    <rect x="286" y="744" width="330" height="8" rx="4" fill="#E4CD9C" opacity=".7"/>
+    <rect x="268" y="706" width="356" height="40" rx="5" fill="#2C2320"/>
+    <rect x="300" y="714" width="300" height="8" rx="4" fill="#C8B49E" opacity=".5"/>
+    <rect x="292" y="666" width="322" height="42" rx="5" fill="url(#sbook)"/>
+    <rect x="292" y="666" width="322" height="9" rx="4" fill="#B8606B" opacity=".6"/>
+    <rect x="332" y="682" width="240" height="6" rx="3" fill="#E9C9B6" opacity=".4"/>
+    <rect x="316" y="770" width="300" height="10" rx="4" fill="#1D1512" opacity=".5"/>
+  </g>
+
+  <!-- vase with dried stems -->
+  <g filter="url(#sblur3)">
+    <path d="M1120 640 C1108 700 1098 750 1104 786 C1110 806 1130 816 1156 816 C1182 816 1202 806 1208 786 C1214 750 1204 700 1192 640 Z" fill="url(#svase)"/>
+    <ellipse cx="1156" cy="640" rx="36" ry="10" fill="#3E1B17"/>
+    <path d="M1130 660 C1124 700 1120 750 1122 780" stroke="#F0C7AC" stroke-width="6" opacity=".35" fill="none"/>
+    <g stroke="#4A3524" stroke-width="4" fill="none" opacity=".85">
+      <path d="M1150 640 C1136 520 1122 450 1100 384"/>
+      <path d="M1158 640 C1160 500 1162 430 1174 356"/>
+      <path d="M1162 640 C1180 540 1204 486 1236 430"/>
+      <path d="M1148 640 C1122 560 1096 520 1064 482"/>
+    </g>
+    <g fill="#8A6547" opacity=".9">
+      <ellipse cx="1098" cy="378" rx="9" ry="18" transform="rotate(-12 1098 378)"/>
+      <ellipse cx="1176" cy="350" rx="8" ry="17" transform="rotate(6 1176 350)"/>
+      <ellipse cx="1240" cy="424" rx="8" ry="15" transform="rotate(24 1240 424)"/>
+      <ellipse cx="1060" cy="476" rx="7" ry="14" transform="rotate(-28 1060 476)"/>
+      <ellipse cx="1150" cy="462" rx="7" ry="13" transform="rotate(10 1150 462)"/>
+    </g>
+  </g>
+
+  <!-- mug -->
+  <g filter="url(#sblur3)">
+    <path d="M742 630 L742 768 C742 796 778 812 816 812 C854 812 890 796 890 768 L890 630 Z" fill="url(#smug)"/>
+    <ellipse cx="816" cy="630" rx="74" ry="22" fill="#FCF3E4"/>
+    <ellipse cx="816" cy="634" rx="56" ry="15" fill="#4A2C1E"/>
+    <path d="M890 668 C936 668 942 748 886 756" fill="none" stroke="#DCC5A9" stroke-width="16" stroke-linecap="round"/>
+    <path d="M760 650 L760 756" stroke="#FFF8EC" stroke-width="10" opacity=".55" filter="url(#sblur2)"/>
+    <path d="M820 560 C806 528 838 512 826 480" stroke="#FFF6E4" stroke-width="7" opacity=".28" fill="none" filter="url(#sblur2)"/>
+  </g>
+
+  <!-- phone with glowing screen -->
+  <g transform="rotate(13 1420 900)" filter="url(#sblur3)">
+    <rect x="1300" y="806" width="228" height="420" rx="30" fill="#191312"/>
+    <rect x="1310" y="816" width="208" height="400" rx="24" fill="url(#sphone)"/>
+    <rect x="1326" y="832" width="176" height="368" rx="16" fill="#F9E4C2" opacity=".55"/>
+    <rect x="1352" y="868" width="124" height="10" rx="5" fill="#8E5C42" opacity=".5"/>
+    <rect x="1352" y="900" width="96" height="8" rx="4" fill="#8E5C42" opacity=".38"/>
+    <rect x="1352" y="930" width="110" height="8" rx="4" fill="#8E5C42" opacity=".3"/>
+  </g>
+  <ellipse cx="1440" cy="880" rx="240" ry="220" fill="#FFD7A4" opacity=".18" filter="url(#sblur)"/>
+
+  <!-- foreground notebook and pen -->
+  <g transform="rotate(-5 700 980)" filter="url(#sblur3)">
+    <rect x="470" y="880" width="500" height="300" rx="8" fill="#F2E4CC"/>
+    <rect x="470" y="880" width="500" height="300" rx="8" fill="none" stroke="#C3A98B" stroke-width="2"/>
+    <rect x="486" y="880" width="470" height="18" fill="#D8C3A4"/>
+    <g stroke="#9A7C60" stroke-width="2" opacity=".5">
+      <line x1="512" y1="942" x2="924" y2="942"/>
+      <line x1="512" y1="982" x2="924" y2="982"/>
+      <line x1="512" y1="1022" x2="860" y2="1022"/>
+      <line x1="512" y1="1062" x2="900" y2="1062"/>
+    </g>
+    <path d="M512 916 L800 916" stroke="#7A2434" stroke-width="7" opacity=".8"/>
+    <rect x="700" y="1090" width="290" height="13" rx="6" fill="#211A17" transform="rotate(-3 845 1096)"/>
+    <path d="M990 1098 L1030 1102 L1004 1122 Z" fill="#C9A96B"/>
+  </g>
+
+  <rect width="1800" height="1150" fill="url(#svig)"/>
+  <rect width="1800" height="1150" filter="url(#sgrain)" style="mix-blend-mode:overlay" opacity=".5"/>
+</svg>

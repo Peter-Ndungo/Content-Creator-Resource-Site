@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1150" width="1800" height="1150" role="img">
+  <defs>
+    <linearGradient id="dbg" x1="0" y1="0" x2=".9" y2="1">
+      <stop offset="0" stop-color="#54202E"/>
+      <stop offset=".45" stop-color="#351321"/>
+      <stop offset="1" stop-color="#150A0E"/>
+    </linearGradient>
+    <linearGradient id="dA" x1="0" y1="0" x2=".3" y2="1">
+      <stop offset="0" stop-color="#E7B2A2" stop-opacity=".7"/>
+      <stop offset=".3" stop-color="#B25C68" stop-opacity=".62"/>
+      <stop offset=".7" stop-color="#671F33" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#2B0F19" stop-opacity=".25"/>
+    </linearGradient>
+    <linearGradient id="dB" x1="0" y1="0" x2=".35" y2="1">
+      <stop offset="0" stop-color="#F5D6BE" stop-opacity=".8"/>
+      <stop offset=".32" stop-color="#CE8185" stop-opacity=".5"/>
+      <stop offset=".72" stop-color="#7A2A3F" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#3A1220" stop-opacity=".15"/>
+    </linearGradient>
+    <linearGradient id="dC" x1="0" y1="0" x2=".25" y2="1">
+      <stop offset="0" stop-color="#8A3448" stop-opacity=".7"/>
+      <stop offset=".5" stop-color="#511A2B" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#1D0B11" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="dgold" x1="0" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#FFE2C0" stop-opacity=".85"/>
+      <stop offset=".45" stop-color="#F4C49E" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#F4C49E" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="dsweep" x1=".9" y1="0" x2=".1" y2="1">
+      <stop offset="0" stop-color="#FFEBD5" stop-opacity=".3"/>
+      <stop offset=".55" stop-color="#FFD9BC" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#FFD9BC" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="dblur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+    <filter id="dblurS" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="40"/></filter>
+    <filter id="dgrain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".64" numOctaves="4" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".18"/></feComponentTransfer>
+    </filter>
+    <radialGradient id="dvig" cx=".45" cy=".35" r=".85">
+      <stop offset=".35" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".72"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1800" height="1150" fill="url(#dbg)"/>
+  <ellipse cx="1280" cy="180" rx="620" ry="460" fill="#9C3B4F" opacity=".35" filter="url(#dblurS)"/>
+  <ellipse cx="220" cy="900" rx="560" ry="380" fill="#5E1B2E" opacity=".4" filter="url(#dblurS)"/>
+
+  <g filter="url(#dblur)">
+    <path d="M-60 -80 C70 250 50 540 140 790 C210 980 180 1110 130 1250 L440 1250 C490 1020 490 810 420 590 C350 370 345 130 400 -80 Z" fill="url(#dA)" opacity=".95"/>
+    <path d="M350 -80 C480 230 455 520 540 790 C600 990 580 1120 540 1250 L840 1250 C900 1010 890 790 815 580 C735 340 730 120 775 -80 Z" fill="url(#dB)" opacity=".92"/>
+    <path d="M720 -80 C850 270 830 540 910 810 C970 1010 950 1120 910 1250 L1190 1250 C1255 1020 1245 800 1165 580 C1080 350 1065 120 1120 -80 Z" fill="url(#dC)" opacity=".95"/>
+    <path d="M1060 -80 C1190 250 1180 540 1260 810 C1320 1010 1300 1120 1270 1250 L1560 1250 C1625 1020 1615 800 1535 570 C1455 340 1435 120 1485 -80 Z" fill="url(#dA)" opacity=".8"/>
+    <path d="M1400 -80 C1510 270 1500 560 1580 820 C1640 1010 1630 1120 1610 1250 L1880 1250 C1930 1020 1920 790 1860 550 C1790 310 1760 100 1810 -80 Z" fill="url(#dB)" opacity=".5"/>
+  </g>
+
+  <g fill="none" stroke="url(#dgold)" stroke-linecap="round" filter="url(#dblur)">
+    <path d="M418 -60 C338 350 362 630 452 890 C522 1080 522 1170 490 1250" stroke-width="30" opacity=".9"/>
+    <path d="M778 -60 C690 370 718 670 808 910 C868 1080 868 1170 842 1250" stroke-width="22" opacity=".75"/>
+    <path d="M1128 -60 C1048 390 1078 670 1158 930 C1208 1090 1208 1170 1186 1250" stroke-width="26" opacity=".55"/>
+    <path d="M1475 -60 C1405 350 1425 650 1495 910" stroke-width="16" opacity=".4"/>
+    <path d="M240 -60 C180 340 196 640 262 900" stroke-width="12" opacity=".3"/>
+  </g>
+
+  <g fill="none" stroke="#150710" stroke-linecap="round" filter="url(#dblur)" opacity=".5">
+    <path d="M610 -60 C525 350 545 670 635 930 C695 1100 695 1170 672 1250" stroke-width="52"/>
+    <path d="M965 -60 C890 390 910 690 990 950 C1040 1110 1040 1180 1020 1250" stroke-width="44"/>
+    <path d="M1315 -60 C1245 370 1265 690 1335 950" stroke-width="38"/>
+  </g>
+
+  <rect x="-200" y="-400" width="1500" height="1900" fill="url(#dsweep)" transform="rotate(-24 900 500)" opacity=".9"/>
+  <rect width="1800" height="1150" fill="url(#dvig)"/>
+  <rect width="1800" height="1150" filter="url(#dgrain)" style="mix-blend-mode:overlay" opacity=".5"/>
+</svg>

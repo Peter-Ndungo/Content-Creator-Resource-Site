@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1250" width="1000" height="1250" role="img">
+  <defs>
+    <linearGradient id="rbg" x1="0" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#231320"/>
+      <stop offset=".5" stop-color="#140C12"/>
+      <stop offset="1" stop-color="#070405"/>
+    </linearGradient>
+    <linearGradient id="rglass" x1=".1" y1="0" x2=".9" y2="1">
+      <stop offset="0" stop-color="#2A1524"/>
+      <stop offset=".42" stop-color="#170D13"/>
+      <stop offset="1" stop-color="#0A0608"/>
+    </linearGradient>
+    <linearGradient id="rframe" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3A2721"/>
+      <stop offset=".4" stop-color="#241713"/>
+      <stop offset="1" stop-color="#4A3128"/>
+    </linearGradient>
+    <linearGradient id="rtable" x1="0" y1="0" x2=".2" y2="1">
+      <stop offset="0" stop-color="#4E342A"/>
+      <stop offset=".3" stop-color="#331F1A"/>
+      <stop offset="1" stop-color="#1A0F0D"/>
+    </linearGradient>
+    <radialGradient id="rbulb" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFE3B4" stop-opacity=".55"/>
+      <stop offset=".45" stop-color="#FFC98A" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#FFC98A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rreflect" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E8B98F" stop-opacity=".2"/>
+      <stop offset=".4" stop-color="#C88A6A" stop-opacity=".07"/>
+      <stop offset="1" stop-color="#C88A6A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rperf" x1="0" y1="0" x2="1" y2=".6">
+      <stop offset="0" stop-color="#E9C4A6" stop-opacity=".85"/>
+      <stop offset=".5" stop-color="#A8766A" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#4E2A2A" stop-opacity=".7"/>
+    </linearGradient>
+    <filter id="rblur" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="34"/></filter>
+    <filter id="rblur2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="rblur3" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.6"/></filter>
+    <filter id="rgrain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="4" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".2"/></feComponentTransfer>
+    </filter>
+    <radialGradient id="rvig" cx=".5" cy=".42" r=".8">
+      <stop offset=".38" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".78"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1000" height="1250" fill="url(#rbg)"/>
+  <ellipse cx="500" cy="470" rx="470" ry="480" fill="#E0A374" opacity=".18" filter="url(#rblur)"/>
+
+  <!-- dressing table -->
+  <rect x="0" y="928" width="1000" height="322" fill="url(#rtable)"/>
+  <rect x="0" y="922" width="1000" height="8" fill="#B98A69" opacity=".7" filter="url(#rblur3)"/>
+  <ellipse cx="500" cy="1010" rx="330" ry="70" fill="url(#rreflect)" filter="url(#rblur2)"/>
+
+  <!-- mirror -->
+  <path d="M150 915 L150 460 A350 350 0 0 1 850 460 L850 915 Z" fill="url(#rframe)"/>
+  <path d="M186 915 L186 460 A314 314 0 0 1 814 460 L814 915 Z" fill="url(#rglass)"/>
+  <path d="M186 915 L186 460 A314 314 0 0 1 814 460 L814 915 Z" fill="none" stroke="#5B3D31" stroke-width="2" opacity=".6"/>
+
+  <!-- reflection inside glass -->
+  <ellipse cx="500" cy="330" rx="260" ry="210" fill="#EBC49C" opacity=".13" filter="url(#rblur)"/>
+  <g filter="url(#rblur)" opacity=".6">
+    <path d="M300 915 C320 770 380 706 486 706 C592 706 652 770 672 915 Z" fill="#331B26"/>
+    <path d="M630 860 C646 790 640 744 610 712" stroke="#E8B78F" stroke-width="8" fill="none" opacity=".5"/>
+  </g>
+  <g filter="url(#rblur2)" opacity=".22">
+    <rect x="252" y="300" width="34" height="600" fill="#F3CBA8"/>
+    <rect x="708" y="250" width="14" height="660" fill="#F3CBA8" opacity=".6"/>
+  </g>
+  <path d="M186 700 C340 640 660 640 814 700" stroke="#F0C69F" stroke-width="3" fill="none" opacity=".18" filter="url(#rblur3)"/>
+
+  <!-- bulbs -->
+  <g>
+    <g>
+      <circle cx="143" cy="330" r="76" fill="url(#rbulb)"/>
+      <circle cx="209" cy="216" r="76" fill="url(#rbulb)"/>
+      <circle cx="310" cy="131" r="76" fill="url(#rbulb)"/>
+      <circle cx="434" cy="86" r="76" fill="url(#rbulb)"/>
+      <circle cx="566" cy="86" r="76" fill="url(#rbulb)"/>
+      <circle cx="690" cy="131" r="76" fill="url(#rbulb)"/>
+      <circle cx="791" cy="216" r="76" fill="url(#rbulb)"/>
+      <circle cx="857" cy="330" r="76" fill="url(#rbulb)"/>
+      <circle cx="112" cy="560" r="72" fill="url(#rbulb)"/>
+      <circle cx="112" cy="740" r="72" fill="url(#rbulb)"/>
+      <circle cx="888" cy="560" r="72" fill="url(#rbulb)"/>
+      <circle cx="888" cy="740" r="72" fill="url(#rbulb)"/>
+    </g>
+    <g fill="#FFEFD2">
+      <circle cx="143" cy="330" r="14"/>
+      <circle cx="209" cy="216" r="14"/>
+      <circle cx="310" cy="131" r="14"/>
+      <circle cx="434" cy="86" r="14"/>
+      <circle cx="566" cy="86" r="14"/>
+      <circle cx="690" cy="131" r="14"/>
+      <circle cx="791" cy="216" r="14"/>
+      <circle cx="857" cy="330" r="14"/>
+      <circle cx="112" cy="560" r="13"/>
+      <circle cx="112" cy="740" r="13"/>
+      <circle cx="888" cy="560" r="13"/>
+      <circle cx="888" cy="740" r="13"/>
+    </g>
+  </g>
+
+  <!-- perfume bottle -->
+  <g filter="url(#rblur3)">
+    <rect x="236" y="826" width="86" height="102" rx="10" fill="url(#rperf)" opacity=".9"/>
+    <rect x="258" y="796" width="42" height="34" rx="5" fill="#2E1A1A"/>
+    <rect x="264" y="770" width="30" height="30" rx="4" fill="#C9A96B"/>
+    <rect x="248" y="850" width="12" height="60" rx="6" fill="#FFF3E0" opacity=".4"/>
+    <ellipse cx="279" cy="934" rx="60" ry="12" fill="#0A0606" opacity=".5" filter="url(#rblur2)"/>
+  </g>
+
+  <!-- brush -->
+  <g transform="rotate(9 740 900)" filter="url(#rblur3)">
+    <rect x="706" y="878" width="72" height="24" rx="12" fill="#2B1B17"/>
+    <rect x="700" y="900" width="84" height="34" rx="16" fill="#4A332A"/>
+    <g stroke="#C8A78C" stroke-width="2" opacity=".5">
+      <line x1="710" y1="906" x2="710" y2="928"/>
+      <line x1="722" y1="906" x2="722" y2="928"/>
+      <line x1="734" y1="906" x2="734" y2="928"/>
+      <line x1="746" y1="906" x2="746" y2="928"/>
+      <line x1="758" y1="906" x2="758" y2="928"/>
+      <line x1="770" y1="906" x2="770" y2="928"/>
+    </g>
+    <path d="M700 934 L784 934 L790 960 L694 960 Z" fill="#1C1210" opacity=".6" filter="url(#rblur2)"/>
+  </g>
+
+  <rect width="1000" height="1250" fill="url(#rvig)"/>
+  <rect width="1000" height="1250" filter="url(#rgrain)" style="mix-blend-mode:overlay" opacity=".6"/>
+</svg>

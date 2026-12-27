@@ -1,0 +1,64 @@
+# Nightshift — working notes
+
+An independent magazine prototype about the business of the adult creator economy.
+Static HTML/CSS/JS, no build step, no dependencies.
+
+## Run
+
+```sh
+python3 -m http.server 12000 --bind 0.0.0.0
+```
+
+Open http://localhost:12000/. Pages: `index.html`, `article.html`,
+`category.html`, `guide.html`, `about.html`.
+
+## Structure
+
+```
+assets/
+  css/site.css      tokens, reset, header, footer, drawer, buttons
+  css/home.css      homepage sections, hero, marquee, numbers, newsletter, footer wordmark
+  css/pages.css     article, category, guide, about, shared section furniture
+  js/site.js        reveal, parallax, drawer, newsletter, filters, copy link
+  art/*.svg         original art-direction plates (window, drapery, studio, room, sheer, glass)
+  favicon.svg
+```
+
+## Design system
+
+- Colour tokens in `site.css` `:root` — ink `#0D090B`, wine `#4C1524`, aubergine
+  `#2A1220`, cream `#FBF7F0`, cream-2 `#EFE6D8`, champagne `#DBBF61`, raspberry `#A9264B`.
+  Champagne is for dark grounds; wine/raspberry for text on light.
+- Type: Fraunces (display, always italic for accent words), Instrument Sans (body),
+  Spline Sans Mono (metadata, labels, captions). Small caps are mono uppercase with
+  `.1–.2em` tracking.
+- Section rhythm alternates dark (ink/aubergine/wine) and light (cream/paper/bone).
+  Sections use `.section` + `.section--cream|paper|bone|dark|aubergine|wine`.
+- Images are treated as `figure.plate` with `--crop-high/--crop-low` and
+  `--tone-wine` duotone variants. Avoid adding photographic or AI imagery; extend the
+  SVG art library instead.
+- Typographic plates (`.plate--type`) are used in card rails/archives to break up imagery.
+
+## Conventions
+
+- British English, sentence case, no exclamation marks, no marketing superlatives.
+- Copy is credible and specific (numbers, scripts, sources). Keep placeholders like
+  `#` links limited to share actions and template downloads.
+- Always add `aria-label`s to icon-only buttons; keep focus states intact.
+- Test at 1440, 1024 and 390 px; no horizontal scroll.
+
+## QA
+
+Screenshots (Playwright with system chromium):
+
+```sh
+python3 - <<'EOF'
+from playwright.sync_api import sync_playwright
+with sync_playwright() as p:
+    b = p.chromium.launch(executable_path="/usr/bin/chromium", args=["--no-sandbox"])
+    pg = b.new_page(viewport={"width": 1440, "height": 1000})
+    pg.goto("http://localhost:12000/index.html", wait_until="networkidle")
+    pg.screenshot(path="/tmp/home.png", full_page=True)
+    b.close()
+EOF
+```
