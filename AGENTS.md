@@ -19,10 +19,15 @@ assets/
   css/site.css      tokens, reset, header, footer, drawer, buttons
   css/home.css      homepage sections, hero, marquee, numbers, newsletter, footer wordmark
   css/pages.css     article, category, guide, about, shared section furniture
-  js/site.js        reveal, parallax, drawer, newsletter, filters, copy link
+  js/site.js        reveal, parallax, drawer, search overlay, newsletter,
+                    filters, share intents, copy link
   art/*.svg         original art-direction plates (window, drapery, studio, room, sheer, glass)
+  downloads/*.txt   the six Field Guide templates (real files, real content)
   favicon.svg
 ```
+
+Search is a client-side index in `site.js` (title, section, minutes, keywords).
+When adding an article, add it to that array too.
 
 ## Design system
 

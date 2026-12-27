@@ -41,7 +41,7 @@
       <a href="about.html">About</a>
     </nav>
     <div class="head-tools">
-      <button class="icon-btn" aria-label="Search Nightshift">
+      <button class="icon-btn" data-search-open aria-label="Search Nightshift" aria-haspopup="dialog">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.4 15.4 5.1 5.1"/></svg>
       </button>
       <a class="btn btn--ghost btn--subscribe" href="#newsletter">Subscribe</a>
@@ -66,7 +66,7 @@
           <p class="cat-head__deck">Scripts, calculators and one-page documents for the parts of the job nobody trains you for. No funnels, no “value bombs”, no one calling you a brand.</p>
         </div>
         <div class="cat-head__aside">
-          <div><span class="k">Templates</span><span class="v">Nine</span></div>
+          <div><span class="k">Templates</span><span class="v">Six</span></div>
           <div><span class="k">Updated</span><span class="v">Monthly</span></div>
           <div><span class="k">Access</span><span class="v">Free</span></div>
         </div>
@@ -125,44 +125,44 @@
       <div class="sec-head reveal">
         <div>
           <p class="sec-head__id">02 <i>/</i> The documents</p>
-          <h2 class="sec-head__title" id="tpl-h">Nine things <em>already written</em></h2>
+          <h2 class="sec-head__title" id="tpl-h">Six things <em>already written</em></h2>
         </div>
-        <div class="sec-head__aside">Plain text and PDF. Editable, printable, no account required — because a template you cannot open is a brochure.</div>
+        <div class="sec-head__aside">Plain text files. Editable, printable, no account required — because a template you cannot open is a brochure.</div>
       </div>
 
       <div class="tpl-grid">
-        <a class="tpl reveal" href="#" download>
-          <div class="tpl__top"><span class="tpl__n">01</span><span class="tpl__type">PDF · 6 pages</span></div>
+        <a class="tpl reveal" href="assets/downloads/rate-card.txt" download>
+          <div class="tpl__top"><span class="tpl__n">01</span><span class="tpl__type">TXT · 3 pages</span></div>
           <h3 class="tpl__t">The rate card, rebuilt</h3>
           <p class="tpl__d">Separates your time, your archive and your attention, with the formula most creators skip.</p>
           <span class="tpl__cta">Download <span class="arw">↓</span></span>
         </a>
-        <a class="tpl reveal" style="--d:60ms" href="#" download>
-          <div class="tpl__top"><span class="tpl__n">02</span><span class="tpl__type">Checklist · 2 pages</span></div>
+        <a class="tpl reveal" style="--d:60ms" href="assets/downloads/leak-plan.txt" download>
+          <div class="tpl__top"><span class="tpl__n">02</span><span class="tpl__type">TXT · 2 pages</span></div>
           <h3 class="tpl__t">The 48-hour leak plan</h3>
           <p class="tpl__d">Who to contact, what to write, and what not to say in the first message. Legal-reviewed.</p>
           <span class="tpl__cta">Download <span class="arw">↓</span></span>
         </a>
-        <a class="tpl reveal" style="--d:120ms" href="#" download>
-          <div class="tpl__top"><span class="tpl__n">03</span><span class="tpl__type">Scripts · 1 page</span></div>
+        <a class="tpl reveal" style="--d:120ms" href="assets/downloads/scripts.txt" download>
+          <div class="tpl__top"><span class="tpl__n">03</span><span class="tpl__type">TXT · 1 page</span></div>
           <h3 class="tpl__t">Scripts for saying no</h3>
           <p class="tpl__d">Twelve replies for the request you do not want to answer — from warmly polite to final.</p>
           <span class="tpl__cta">Download <span class="arw">↓</span></span>
         </a>
-        <a class="tpl reveal" href="#" download>
-          <div class="tpl__top"><span class="tpl__n">04</span><span class="tpl__type">Sheet · 1 page</span></div>
+        <a class="tpl reveal" href="assets/downloads/set-aside.txt" download>
+          <div class="tpl__top"><span class="tpl__n">04</span><span class="tpl__type">TXT · 2 pages</span></div>
           <h3 class="tpl__t">The monthly set-aside</h3>
           <p class="tpl__d">A one-page sum for holding tax and slow months without pretending you are an accountant.</p>
           <span class="tpl__cta">Download <span class="arw">↓</span></span>
         </a>
-        <a class="tpl reveal" style="--d:60ms" href="#" download>
-          <div class="tpl__top"><span class="tpl__n">05</span><span class="tpl__type">Doc · 3 pages</span></div>
+        <a class="tpl reveal" style="--d:60ms" href="assets/downloads/custom-brief.txt" download>
+          <div class="tpl__top"><span class="tpl__n">05</span><span class="tpl__type">TXT · 1 page</span></div>
           <h3 class="tpl__t">The custom brief</h3>
           <p class="tpl__d">The five questions that stop a request becoming an argument three days later.</p>
           <span class="tpl__cta">Download <span class="arw">↓</span></span>
         </a>
-        <a class="tpl reveal" style="--d:120ms" href="#" download>
-          <div class="tpl__top"><span class="tpl__n">06</span><span class="tpl__type">Script · 1 page</span></div>
+        <a class="tpl reveal" style="--d:120ms" href="assets/downloads/price-rise.txt" download>
+          <div class="tpl__top"><span class="tpl__n">06</span><span class="tpl__type">TXT · 1 page</span></div>
           <h3 class="tpl__t">The price-rise message</h3>
           <p class="tpl__d">Three sentences: the change, the protection, the reason. No scarcity theatre.</p>
           <span class="tpl__cta">Download <span class="arw">↓</span></span>
@@ -288,6 +288,34 @@
     <div class="site-foot__word" aria-hidden="true">night<em>shift</em></div>
   </div>
 </footer>
+
+<div class="search" data-search aria-hidden="true" role="dialog" aria-modal="true" aria-label="Search Nightshift">
+  <div class="wrap search__wrap">
+    <div class="search__top">
+      <p class="search__brand">night<em>shift</em><i>Search the archive</i></p>
+      <button class="icon-btn" data-search-close aria-label="Close search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+      </button>
+    </div>
+    <div class="search__body">
+      <label class="search__label" for="search-input">Search essays, interviews and templates</label>
+      <input id="search-input" type="search" placeholder="pricing, payouts, boundaries…" autocomplete="off" data-search-input>
+      <div class="search__suggest">
+        <span>Try</span>
+        <button type="button" data-q="pricing">Pricing</button>
+        <button type="button" data-q="payouts">Payouts</button>
+        <button type="button" data-q="tax">Tax</button>
+        <button type="button" data-q="care">Care</button>
+      </div>
+      <p class="search__count" data-search-count aria-live="polite"></p>
+      <ul class="search__results" data-search-results></ul>
+    </div>
+    <div class="search__foot">
+      <span>Press Esc to close · / to open</span>
+      <span>Issue 07 — Winter 2026</span>
+    </div>
+  </div>
+</div>
 
 <div class="drawer" id="drawer" aria-hidden="true">
   <div class="drawer__top">

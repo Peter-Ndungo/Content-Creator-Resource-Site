@@ -1,0 +1,65 @@
+NIGHTSHIFT — THE FIELD GUIDE
+The 48-hour leak plan
+Issue 07 · Winter 2026 · nightshift.press
+
+When paid content appears somewhere you did not put it, the first hour
+decides how the next week feels. This is the order that keeps you calm
+and keeps a record.
+
+Not legal advice. If money or safety is at risk, speak to a lawyer.
+
+--------------------------------------------------------------------------
+HOUR 0 — DO NOTHING PUBLIC
+
+  [ ] Screenshot the page: URL, timestamp, uploader name. Full screen.
+  [ ] Save the file yourself. Do not rely on the link staying up.
+  [ ] Write one line in a notes app: what was leaked, where, when.
+  [ ] Close the tab. You cannot un-see it and you do not need to watch it.
+
+--------------------------------------------------------------------------
+HOUR 1 — THE PLATFORM ROUTE
+
+  [ ] Use the host's own reporting tool, not a public reply.
+  [ ] File as copyright infringement if you own the material.
+  [ ] Keep the ticket number. This is the only thing that matters later.
+  [ ] If the host is a social platform, file once per post, not once per user.
+
+--------------------------------------------------------------------------
+HOUR 6 — THE PEOPLE WHO MATTER
+
+  [ ] Tell your subscribers in one short post: "Something of mine is
+      circulating. I am handling it. Please don't share it."
+  [ ] Do not name the leaker publicly. It recruits them an audience.
+  [ ] Tell one friend or colleague so you are not carrying it alone.
+
+--------------------------------------------------------------------------
+HOUR 24 — THE SECOND ROUTE
+
+  [ ] If the host ignored you, file with their upstream provider or CDN.
+  [ ] If the leak is on a known pirate site, use the site's DMCA form
+      and keep the confirmation email.
+  [ ] Check whether the leak is monetised. If it is, that changes the advice.
+
+--------------------------------------------------------------------------
+HOUR 48 — THE DECISION
+
+  [ ] Decide what "resolved" means for you: removed, or de-indexed,
+      or simply recorded. All three are legitimate endings.
+  [ ] Adjust one thing only: a watermark, a tier boundary, a sharing rule.
+  [ ] Put the ticket numbers in one folder you will find again.
+
+--------------------------------------------------------------------------
+WHAT NOT TO SAY IN THE FIRST MESSAGE
+
+  x "You have ruined my life."        Hosts close emotional tickets.
+  x "I'll pay you to take it down."    Sets a price for next time.
+  x "My lawyer will contact you."      Unless they will, today.
+  x Anything that identifies the buyer or the subscriber.
+
+--------------------------------------------------------------------------
+RECORD
+
+  Date / platform / URL / ticket / outcome / time spent
+
+Nightshift is reader-funded. The Nightcap letter, every Thursday:
+nightshift.press
