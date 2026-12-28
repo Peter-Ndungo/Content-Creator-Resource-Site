@@ -11,10 +11,10 @@ Static HTML, CSS and JavaScript. No build step, no dependencies, no tracking.
 ## Run it
 
 ```sh
-python3 -m http.server 12000
+python3 tools/preview.py        # static server, no-store headers
 ```
 
-Then open <http://localhost:12000/>.
+Then open <http://localhost:12000/>. Edits show on reload; there is no build step.
 
 ## Pages
 

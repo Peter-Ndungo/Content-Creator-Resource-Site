@@ -5,12 +5,20 @@ Static HTML/CSS/JS, no build step, no dependencies.
 
 ## Run
 
+Live preview: **https://work-1-egizpevemlzdlrib.prod-runtime.all-hands.dev/**
+(port 12000 of this sandbox; changes appear on reload, no build step).
+
+```sh
+python3 tools/preview.py           # http.server + Cache-Control: no-store
+```
+
+Plain fallback, if that script is gone (browsers may cache CSS — hard-refresh):
+
 ```sh
 python3 -m http.server 12000 --bind 0.0.0.0
 ```
 
-Open http://localhost:12000/. Pages: `index.html`, `article.html`,
-`category.html`, `guide.html`, `about.html`.
+Pages: `index.html`, `article.html`, `category.html`, `guide.html`, `about.html`.
 
 ## Structure
 
