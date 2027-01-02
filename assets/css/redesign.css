@@ -6,17 +6,17 @@
 
 /* ---------- header: brand row + two-level navigation ---------- */
 .site-head{position:relative;top:auto}
-.site-head__row{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
+.site-head .site-head__row{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
 .site-head__row .brand{flex:none}
 .head-tools{margin-left:auto}
 .menu-btn{display:none}
 .site-head__nav{border-top:1px solid rgba(244,238,228,.1)}
-.site-head__nav .wrap{display:block;height:auto;gap:0;padding:0}
-.site-head__main{padding:11px 0}
-.site-head__sub{border-top:1px solid rgba(244,238,228,.08);background:rgba(244,238,228,.025)}
+.site-head__nav .wrap{display:block;height:auto;gap:0}
+.site-head__main{padding:11px 0 4px}
+.site-head__sub{padding:4px 0 11px}
 .mainnav{
-  display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;
-  gap:clamp(12px,1.6vw,30px);width:100%;
+  display:flex;flex-wrap:nowrap;align-items:center;justify-content:flex-start;
+  gap:clamp(14px,1.8vw,32px);width:100%;
 }
 .mainnav a{
   position:relative;font-size:.72rem;letter-spacing:.07em;text-transform:uppercase;
@@ -26,15 +26,7 @@
 .mainnav a:hover,.mainnav a[aria-current="page"]{color:var(--cream)}
 .mainnav a:hover::after,.mainnav a[aria-current="page"]::after{width:100%}
 .mainnav a[aria-current="page"]{color:var(--champagne)}
-.mainnav--products{
-  display:grid;grid-template-columns:auto repeat(4,minmax(0,1fr));
-  align-items:center;gap:clamp(14px,2vw,28px);padding:8px 0;
-}
-.mainnav--products a{color:rgba(244,238,228,.8)}
-.mainnav__label{
-  font-family:var(--mono);font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;
-  color:var(--champagne);white-space:nowrap;padding-right:clamp(6px,1.6vw,26px);
-}
+.mainnav--products a{color:rgba(244,238,228,.66)}
 
 /* compact hero so the eyebrow follows the header closely */
 .hero__inner{padding-top:clamp(22px,2.8vw,40px);min-height:0;align-items:start}
@@ -221,7 +213,7 @@ body.age-locked{overflow:hidden}
   .empty-note{grid-template-columns:1fr}
 }
 @media (max-width:760px){
-  .site-head__row{height:60px}
+  .site-head .site-head__row{height:60px}
   .rcards{grid-template-columns:1fr}
   .pcards{grid-template-columns:1fr}
   .standards{grid-template-columns:1fr}

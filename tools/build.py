@@ -42,10 +42,10 @@ def head(title, description, og_type="website"):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 {FONT_LINK}
-<link rel="stylesheet" href="assets/css/site.css?v=12">
-<link rel="stylesheet" href="assets/css/home.css?v=12">
-<link rel="stylesheet" href="assets/css/pages.css?v=12">
-<link rel="stylesheet" href="assets/css/redesign.css?v=12">
+<link rel="stylesheet" href="assets/css/site.css?v=13">
+<link rel="stylesheet" href="assets/css/home.css?v=13">
+<link rel="stylesheet" href="assets/css/pages.css?v=13">
+<link rel="stylesheet" href="assets/css/redesign.css?v=13">
 <noscript><style>.reveal{{opacity:1;transform:none}}</style></noscript>
 </head>'''
 
@@ -92,7 +92,6 @@ def header(active):
     </div>
     <div class="wrap site-head__sub">
       <nav class="mainnav mainnav--products" aria-label="Product categories">
-        <span class="mainnav__label" aria-hidden="true">Products</span>
         {''.join(products)}
       </nav>
     </div>
