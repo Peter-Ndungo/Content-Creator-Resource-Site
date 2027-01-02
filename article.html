@@ -6,49 +6,65 @@
 <meta name="theme-color" content="#0D090B">
 <title>What a fan is actually paying for — Nightshift</title>
 <meta name="description" content="A pricing essay for people who hate pricing: the three levers behind a page's revenue, the discount trap, and how to raise a price without losing the room.">
-<meta property="og:title" content="What a fan is actually paying for">
-<meta property="og:description" content="The quiet maths of pricing your page.">
+<meta property="og:title" content="What a fan is actually paying for — Nightshift">
+<meta property="og:description" content="A pricing essay for people who hate pricing: the three levers behind a page's revenue, the discount trap, and how to raise a price without losing the room.">
 <meta property="og:type" content="article">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Spline+Sans+Mono:wght@300..600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css">
-<link rel="stylesheet" href="assets/css/home.css">
-<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/site.css?v=11">
+<link rel="stylesheet" href="assets/css/home.css?v=11">
+<link rel="stylesheet" href="assets/css/pages.css?v=11">
+<link rel="stylesheet" href="assets/css/redesign.css?v=11">
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
+
+<div class="agegate" data-agegate role="dialog" aria-modal="true" aria-labelledby="agegate-title" aria-describedby="agegate-desc">
+  <div class="agegate__panel">
+    <div class="agegate__top">
+      <a class="brand" href="index.html" aria-label="Nightshift, home">night<em>shift</em><span class="bz" aria-hidden="true">✳</span></a>
+      <span class="agegate__tag">Adults only · 18+</span>
+    </div>
+    <p class="agegate__title" id="agegate-title">Are you <em>18 or older?</em></p>
+    <p class="agegate__text" id="agegate-desc">Nightshift is an educational resource about the adult content industry and adult products. It includes mature product information and is intended for adults aged 18 and over.</p>
+    <p class="agegate__text">Please confirm your age to continue.</p>
+    <div class="agegate__actions">
+      <button class="btn btn--solid" type="button" data-age-yes>I am 18 or older <span class="arw">→</span></button>
+      <button class="btn btn--ghost" type="button" data-age-no>I am under 18</button>
+    </div>
+    <div class="agegate__deny" hidden>
+      <h2 tabindex="-1">Nightshift is for adults only.</h2>
+      <p>Thank you for your honesty. Please close this page and come back when you are 18 or older.</p>
+    </div>
+    <p class="agegate__note">This is a self-declared age confirmation, not identity verification. It is stored in this browser only. Nightshift collects no personal details.</p>
+  </div>
+</div>
+
 <a class="skip" href="#main">Skip to content</a>
-<div class="progress" aria-hidden="true"></div>
 
 <div class="topline">
   <div class="wrap">
-    <span>Issue 07 — Winter 2026</span>
-    <span class="topline__mid">Independent &amp; reader-funded · <b>18+</b> only</span>
-    <span>Sunday 27 December 2026</span>
+    <span>Nightshift Resource Centre</span>
+    <span class="topline__mid">Independent &amp; educational · <b>18+</b> only</span>
+    <span>Articles · Guides · Product information</span>
   </div>
 </div>
 
 <header class="site-head">
-  <div class="wrap">
+  <div class="wrap site-head__row">
     <a class="brand" href="index.html" aria-label="Nightshift, home">night<em>shift</em><span class="bz" aria-hidden="true">✳</span></a>
-    <nav class="nav" aria-label="Sections">
-      <a href="category.html" aria-current="page">Ledger</a>
-      <a href="category.html">Craft</a>
-      <a href="category.html">Platform</a>
-      <a href="category.html">Care</a>
-      <a href="index.html#int-h">Interview</a>
-      <a href="about.html">About</a>
-    </nav>
     <div class="head-tools">
-      <button class="icon-btn" data-search-open aria-label="Search Nightshift" aria-haspopup="dialog">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.4 15.4 5.1 5.1"/></svg>
-      </button>
-      <a class="btn btn--ghost btn--subscribe" href="#newsletter">Subscribe</a>
-      <button class="icon-btn menu-btn" data-menu-open aria-expanded="false" aria-controls="drawer" aria-label="Open menu">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
-      </button>
+      <button class="icon-btn" data-search-open aria-label="Search Nightshift" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.4 15.4 5.1 5.1"/></svg></button>
+      <button class="icon-btn menu-btn" data-menu-open aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+    </div>
+  </div>
+  <div class="site-head__nav">
+    <div class="wrap">
+      <nav class="mainnav" aria-label="Main sections">
+        <a href="business-finance.html" aria-current="page">Business & Finance</a><a href="content-creation.html">Content Creation</a><a href="platforms-marketing.html">Platforms & Marketing</a><a href="safety-wellbeing.html">Safety & Wellbeing</a><a href="stories-interviews.html">Stories & Interviews</a><span class="mainnav__sep" aria-hidden="true"></span><a href="dildos.html">Dildos</a><a href="vibrators.html">Vibrators</a><a href="lubricants.html">Lubricants</a><a href="lingerie.html">Lingerie</a><a href="guides.html">Guides</a><a href="about.html">About</a>
+      </nav>
     </div>
   </div>
 </header>
@@ -56,13 +72,12 @@
 <main id="main">
 
   <article>
-
     <header class="art-head grain">
       <div class="wrap">
         <div class="art-head__top">
           <nav class="art-head__crumbs" aria-label="Breadcrumb">
             <a href="index.html">Nightshift</a><i>/</i>
-            <a href="category.html">The Ledger</a><i>/</i>
+            <a href="business-finance.html">Business &amp; Finance</a><i>/</i>
             <span>Essay</span>
           </nav>
           <div class="art-head__share">
@@ -75,17 +90,16 @@
 
         <div class="art-head__grid">
           <div>
-            <p class="kicker kicker--champagne">The Ledger — Essay · No. 04</p>
+            <p class="kicker kicker--champagne">Business &amp; Finance — Essay</p>
             <h1 class="art-head__title">What a fan is <em>actually</em> paying for</h1>
             <p class="art-head__stand">It isn’t the photograph. It’s the eight minutes in which someone is thinking only about you — and that is a service with a price, a cost and a limit.</p>
           </div>
           <div class="art-head__side">
             <dl>
-              <div><dt>Words by</dt><dd><span class="av">MV</span>Mara Voss</dd></div>
-              <div><dt>Photography</dt><dd>Nightshift Studio</dd></div>
-              <div><dt>Published</dt><dd>27 December 2026</dd></div>
-              <div><dt>Reading time</dt><dd>7 minutes</dd></div>
-              <div><dt>Issue</dt><dd>No. 07 — p. 24</dd></div>
+              <div><dt>Words by</dt><dd>Nightshift editorial</dd></div>
+              <div><dt>Section</dt><dd>Business &amp; Finance</dd></div>
+              <div><dt>Format</dt><dd>Essay</dd></div>
+              <div><dt>Reading time</dt><dd>5 minutes</dd></div>
             </dl>
           </div>
         </div>
@@ -97,8 +111,8 @@
             <img src="assets/art/drapery.svg" alt="Deep wine silk falling in loose folds, lit from one side." width="1800" height="1150">
           </div>
           <figcaption class="art-hero__cap">
-            <p class="caption caption--light"><b>Above</b> — silk study no. 3, shot at 1/15 sec in the Winter studio.</p>
-            <p class="caption caption--light">Nightshift Archive / p. 24</p>
+            <p class="caption caption--light"><b>Above</b> — silk study no. 3. Original Nightshift illustration.</p>
+            <p class="caption caption--light">Business &amp; Finance</p>
           </figcaption>
         </figure>
       </div>
@@ -106,7 +120,6 @@
 
     <div class="article">
       <div class="wrap article__grid">
-
         <aside class="note note--sticky">
           <b>Three definitions</b>
           ARPU — average revenue per subscriber, per month.<br><br>
@@ -134,7 +147,7 @@
 
         <blockquote class="pull">
           <p>“A price is not a fact about your body. It is a sentence about your business — and you are allowed to edit it.”</p>
-          <cite>Mara Voss, The Ledger</cite>
+          <cite>Nightshift editorial, Business &amp; Finance</cite>
         </blockquote>
 
         <div class="article__main">
@@ -176,7 +189,7 @@
 
         <aside class="note">
           <b>Method</b>
-          The arithmetic is checkable: monthly revenue ≈ subscribers × (price + attach rate × average basket). The table is a worked example, not survey data — no reader survey or creator interviews were conducted for this edition. Fees and tax rules change; check your platform’s current schedule and gov.uk before relying on any figure.
+          The arithmetic is checkable: monthly revenue ≈ subscribers × (price + attach rate × average basket). The table is a worked example, not survey data — no reader survey was run for this essay. Fees and tax rules change; check your platform’s current schedule and gov.uk before relying on any figure.
         </aside>
 
         <div class="article__main">
@@ -226,7 +239,7 @@
             <ul>
               <li>UK Self Assessment deadlines — 31 January, and 31 July for payments on account: <a href="https://www.gov.uk/self-assessment-tax-returns/deadlines" target="_blank" rel="noopener">gov.uk</a>.</li>
               <li>Platform fees: the figures in this essay are illustrative. Confirm the current creator fee and payout terms in your own platform’s fee schedule.</li>
-              <li>Reading time is calculated at roughly 225 words per minute across the 1,586-word body.</li>
+              <li>Reading time is calculated at roughly 225 words per minute across the article text.</li>
             </ul>
           </aside>
 
@@ -234,75 +247,48 @@
 
         <div class="art-end">
           <div class="art-author">
-            <span class="mono-av">MV</span>
+            <span class="mono-av">N</span>
             <div>
-              <b>Mara Voss</b>
-              <p>Contributing editor at Nightshift, writing about pricing and the arithmetic of attention. Pen name, as with every byline in this demonstration edition.</p>
+              <b>Nightshift editorial</b>
+              <p>Words by the Nightshift editorial team. Nightshift publishes educational articles and guides about the adult content industry.</p>
             </div>
           </div>
-          <div class="art-tags" aria-label="Article tags">
-            <a href="category.html">Pricing</a>
-            <a href="category.html">The Ledger</a>
-            <a href="category.html">Subscriptions</a>
-            <a href="category.html">Long read</a>
-          </div>
+          <nav class="art-tags" aria-label="Article tags">
+            <a href="business-finance.html">Pricing</a>
+            <a href="business-finance.html">Business &amp; Finance</a>
+            <a href="business-finance.html">Subscriptions</a>
+            <a href="business-finance.html">Long read</a>
+          </nav>
         </div>
-
       </div>
     </div>
   </article>
 
-  <section class="related" aria-labelledby="rel-h">
+  <section class="section section--cream" aria-labelledby="rel-h">
     <div class="wrap">
       <div class="sec-head reveal">
         <div>
-          <p class="sec-head__id">Keep reading</p>
-          <h2 class="sec-head__title" id="rel-h">Next in <em>the Ledger</em></h2>
+          <p class="sec-head__id">Keep going</p>
+          <h2 class="sec-head__title" id="rel-h">Next on <em>Nightshift</em></h2>
         </div>
-        <div class="sec-head__aside">Three more pieces on money, without the motivational fog.</div>
+        <div class="sec-head__aside">Two guides and the full section that support this essay.</div>
       </div>
-      <div class="related__grid">
-        <a class="related-card reveal" href="category.html#contents">
-          <div class="plate plate--tone-wine"><img src="assets/art/room.svg" alt="Warm bulbs around a dressing-room mirror."></div>
-          <span class="related-card__cat">The Ledger · 6 min</span>
-          <h3 class="related-card__title">The 20% platform fee is not your biggest cost</h3>
+      <div class="relcards">
+        <a class="relcard reveal" style="--d:0ms" href="guides.html#templates">
+          <span class="relcard__k">Guides · Template</span>
+          <span class="relcard__t">The rate card, rebuilt</span>
+          <span class="relcard__d">One page for your time, your archive and your attention, with the formula this essay describes.</span>
         </a>
-        <a class="related-card reveal" style="--d:100ms" href="category.html#contents">
-          <div class="plate plate--crop-high"><img src="assets/art/window.svg" alt="Figure in slatted window light."></div>
-          <span class="related-card__cat">The Ledger · 7 min</span>
-          <h3 class="related-card__title">How to price a custom without hating yourself</h3>
+        <a class="relcard reveal" style="--d:70ms" href="guides.html#templates">
+          <span class="relcard__k">Guides · Template</span>
+          <span class="relcard__t">The price-rise message</span>
+          <span class="relcard__d">Three sentences: the change, the protection, the reason. No scarcity theatre.</span>
         </a>
-        <a class="related-card reveal" style="--d:200ms" href="category.html#contents">
-          <div class="plate"><img src="assets/art/studio.svg" alt="A desk at night with notebook and lamp light."></div>
-          <span class="related-card__cat">The Ledger · 4 min</span>
-          <h3 class="related-card__title">A rate card that survives a bad month</h3>
+        <a class="relcard reveal" style="--d:140ms" href="business-finance.html">
+          <span class="relcard__k">Section · Money</span>
+          <span class="relcard__t">Business &amp; Finance</span>
+          <span class="relcard__d">The full section: published articles and the coverage in preparation.</span>
         </a>
-      </div>
-    </div>
-  </section>
-
-  <section class="newsletter grain" id="newsletter" aria-labelledby="nl-h">
-    <div class="wrap">
-      <div>
-        <p class="kicker kicker--champagne">The Nightcap — every Thursday</p>
-        <h2 class="newsletter__title" id="nl-h">The part they<br><em>don’t teach you.</em></h2>
-        <p class="newsletter__deck">The next essay, one tool and one thing worth reading — sent when the piece is finished, not when the calendar says so.</p>
-        <form class="newsletter__form" data-newsletter novalidate>
-          <div class="field">
-            <label class="sr" for="nl-email">Your email address</label>
-            <input id="nl-email" type="email" name="email" placeholder="you@somewhere.com" required autocomplete="email">
-            <button type="submit">Subscribe <span class="arw">→</span></button>
-          </div>
-          <p class="newsletter__ok" role="status" aria-live="polite"></p>
-          <p class="newsletter__fine">18+ only. One email a week. Unsubscribe in one click.</p>
-        </form>
-      </div>
-      <div class="newsletter__stamp" aria-hidden="true">
-        <div>
-          <p class="nl-n">N°07</p>
-          <p class="nl-t">The Nightcap</p>
-          <p class="nl-s">“For people who work while the city sleeps.”</p>
-        </div>
       </div>
     </div>
   </section>
@@ -313,40 +299,39 @@
   <div class="wrap">
     <div class="site-foot__grid">
       <div>
-        <a class="brand" href="index.html">night<em>shift</em><span class="bz">✳</span></a>
-        <p class="site-foot__blurb">An independent working magazine for the adult creator economy. Money, craft, platforms and care — reported properly, written like adults.</p>
+        <a class="brand" href="index.html" aria-label="Nightshift, home">night<em>shift</em><span class="bz" aria-hidden="true">✳</span></a>
+        <p class="site-foot__blurb">An independent resource centre for the adult content industry and adult products. Clear, educational information for adults aged 18 and over.</p>
         <span class="site-foot__badge">18+ · Adult industry resource</span>
-        <p class="site-foot__note">Demonstration edition — a design prototype. Bylines are pen names; figures, quotes and the masthead are illustrative.</p>
+        <p class="site-foot__note">Nightshift publishes general education, not legal, financial or medical advice. Product coverage is independent. Affiliate links, where used, are disclosed in the article that contains them.</p>
       </div>
       <div class="foot-col">
-        <h4>Sections</h4>
-        <a href="category.html">The Ledger</a>
-        <a href="category.html">The Craft</a>
-        <a href="category.html">Platform</a>
-        <a href="category.html">Care</a>
-        <a href="index.html#int-h">Interviews</a>
-        <a href="guide.html">Field Guide</a>
+        <h4>Work &amp; craft</h4>
+        <a href="business-finance.html">Business &amp; Finance</a>
+        <a href="content-creation.html">Content Creation</a>
+        <a href="platforms-marketing.html">Platforms &amp; Marketing</a>
+        <a href="safety-wellbeing.html">Safety &amp; Wellbeing</a>
+        <a href="stories-interviews.html">Stories &amp; Interviews</a>
+        <a href="guides.html">Guides &amp; templates</a>
       </div>
       <div class="foot-col">
-        <h4>Publication</h4>
+        <h4>Products &amp; care</h4>
+        <a href="dildos.html">Dildos</a>
+        <a href="vibrators.html">Vibrators</a>
+        <a href="lubricants.html">Lubricants</a>
+        <a href="lingerie.html">Lingerie</a>
+      </div>
+      <div class="foot-col">
+        <h4>Nightshift</h4>
         <a href="about.html">About Nightshift</a>
-        <a href="about.html">Masthead</a>
-        <a href="about.html">Submissions</a>
-        <a href="about.html">Ethics &amp; corrections</a>
-        <a href="about.html">Contact</a>
-      </div>
-      <div class="foot-col">
-        <h4>Legal</h4>
-        <a href="about.html">Terms of use</a>
-        <a href="about.html">Privacy</a>
-        <a href="about.html">Cookie settings</a>
-        <a href="about.html">18+ policy</a>
-        <a href="about.html">Accessibility</a>
+        <a href="about.html#standards">Editorial standards</a>
+        <a href="about.html#privacy">Privacy &amp; age confirmation</a>
+        <a href="article.html">Featured essay</a>
+        <a href="guides.html#templates">Free templates</a>
       </div>
     </div>
     <div class="site-foot__mast">
-      <span>© <span data-year>2026</span> Nightshift Media</span>
-      <span>Set in Fraunces &amp; Instrument Sans</span>
+      <span>© <span data-year>2026</span> Nightshift</span>
+      <span>Set in Fraunces, Instrument Sans &amp; Spline Sans Mono</span>
       <span>Made for adults, by adults</span>
       <a href="#main">Back to top ↑</a>
     </div>
@@ -357,52 +342,41 @@
 <div class="search" data-search aria-hidden="true" role="dialog" aria-modal="true" aria-label="Search Nightshift">
   <div class="wrap search__wrap">
     <div class="search__top">
-      <p class="search__brand">night<em>shift</em><i>Search the archive</i></p>
-      <button class="icon-btn" data-search-close aria-label="Close search">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
-      </button>
+      <p class="search__brand">night<em>shift</em><i>Search the resource centre</i></p>
+      <button class="icon-btn" data-search-close aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
     </div>
     <div class="search__body">
-      <label class="search__label" for="search-input">Search essays, interviews and templates</label>
-      <input id="search-input" type="search" placeholder="pricing, payouts, boundaries…" autocomplete="off" data-search-input>
+      <label class="search__label" for="search-input">Search articles, sections and guides</label>
+      <input id="search-input" type="search" placeholder="pricing, lighting, safety, lingerie…" autocomplete="off" data-search-input>
       <div class="search__suggest">
         <span>Try</span>
         <button type="button" data-q="pricing">Pricing</button>
-        <button type="button" data-q="payouts">Payouts</button>
-        <button type="button" data-q="tax">Tax</button>
-        <button type="button" data-q="care">Care</button>
+        <button type="button" data-q="lighting">Lighting</button>
+        <button type="button" data-q="safety">Safety</button>
+        <button type="button" data-q="lingerie">Lingerie</button>
       </div>
       <p class="search__count" data-search-count aria-live="polite"></p>
       <ul class="search__results" data-search-results></ul>
     </div>
     <div class="search__foot">
       <span>Press Esc to close · / to open</span>
-      <span>Issue 07 — Winter 2026</span>
+      <span>Nightshift Resource Centre</span>
     </div>
   </div>
 </div>
 
 <div class="drawer" id="drawer" aria-hidden="true">
   <div class="drawer__top">
-    <a class="brand" href="index.html">night<em>shift</em><span class="bz">✳</span></a>
-    <button class="icon-btn" data-menu-close aria-label="Close menu">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
-    </button>
+    <a class="brand" href="index.html" aria-label="Nightshift, home">night<em>shift</em><span class="bz" aria-hidden="true">✳</span></a>
+    <button class="icon-btn" data-menu-close aria-label="Close menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
   </div>
   <nav class="drawer__links" aria-label="Mobile sections">
-    <a href="category.html">The Ledger <span>01</span></a>
-    <a href="category.html">The Craft <span>02</span></a>
-    <a href="category.html">Platform <span>03</span></a>
-    <a href="category.html">Care <span>04</span></a>
-    <a href="index.html#int-h">Interviews <span>05</span></a>
-    <a href="about.html">About <span>06</span></a>
+    <a href="business-finance.html" aria-current="page">Business & Finance <span>01</span></a><a href="content-creation.html">Content Creation <span>02</span></a><a href="platforms-marketing.html">Platforms & Marketing <span>03</span></a><a href="safety-wellbeing.html">Safety & Wellbeing <span>04</span></a><a href="stories-interviews.html">Stories & Interviews <span>05</span></a><a href="dildos.html">Dildos <span>06</span></a><a href="vibrators.html">Vibrators <span>07</span></a><a href="lubricants.html">Lubricants <span>08</span></a><a href="lingerie.html">Lingerie <span>09</span></a><a href="guides.html">Guides <span>10</span></a><a href="about.html">About <span>11</span></a>
   </nav>
   <div class="drawer__foot">
-    <a class="btn btn--solid" href="#newsletter">Subscribe — it’s free <span class="arw">→</span></a>
-    <p class="newsletter__fine">Issue 07 · Winter 2026 · 18+ only</p>
+    <p class="newsletter__fine">Nightshift Resource Centre · 18+ only</p>
   </div>
 </div>
-
-<script src="assets/js/site.js" defer></script>
+<script src="assets/js/site.js?v=11" defer></script>
 </body>
 </html>

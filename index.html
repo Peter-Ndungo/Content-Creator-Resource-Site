@@ -5,49 +5,66 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0D090B">
 <title>Nightshift — The business of being wanted</title>
-<meta name="description" content="Nightshift is an independent working magazine about money, boundaries and the craft of the adult creator economy. Essays, interviews and field guides for people who work after hours.">
+<meta name="description" content="Nightshift is a resource centre for the adult content industry and adult products: articles, free guides and product information for adults aged 18 and over.">
 <meta property="og:title" content="Nightshift — The business of being wanted">
-<meta property="og:description" content="An independent working magazine for the adult creator economy.">
+<meta property="og:description" content="Nightshift is a resource centre for the adult content industry and adult products: articles, free guides and product information for adults aged 18 and over.">
 <meta property="og:type" content="website">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Spline+Sans+Mono:wght@300..600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css">
-<link rel="stylesheet" href="assets/css/home.css">
-<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/site.css?v=11">
+<link rel="stylesheet" href="assets/css/home.css?v=11">
+<link rel="stylesheet" href="assets/css/pages.css?v=11">
+<link rel="stylesheet" href="assets/css/redesign.css?v=11">
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
+
+<div class="agegate" data-agegate role="dialog" aria-modal="true" aria-labelledby="agegate-title" aria-describedby="agegate-desc">
+  <div class="agegate__panel">
+    <div class="agegate__top">
+      <a class="brand" href="index.html" aria-label="Nightshift, home">night<em>shift</em><span class="bz" aria-hidden="true">✳</span></a>
+      <span class="agegate__tag">Adults only · 18+</span>
+    </div>
+    <p class="agegate__title" id="agegate-title">Are you <em>18 or older?</em></p>
+    <p class="agegate__text" id="agegate-desc">Nightshift is an educational resource about the adult content industry and adult products. It includes mature product information and is intended for adults aged 18 and over.</p>
+    <p class="agegate__text">Please confirm your age to continue.</p>
+    <div class="agegate__actions">
+      <button class="btn btn--solid" type="button" data-age-yes>I am 18 or older <span class="arw">→</span></button>
+      <button class="btn btn--ghost" type="button" data-age-no>I am under 18</button>
+    </div>
+    <div class="agegate__deny" hidden>
+      <h2 tabindex="-1">Nightshift is for adults only.</h2>
+      <p>Thank you for your honesty. Please close this page and come back when you are 18 or older.</p>
+    </div>
+    <p class="agegate__note">This is a self-declared age confirmation, not identity verification. It is stored in this browser only. Nightshift collects no personal details.</p>
+  </div>
+</div>
+
 <a class="skip" href="#main">Skip to content</a>
 
 <div class="topline">
   <div class="wrap">
-    <span>Issue 07 — Winter 2026</span>
-    <span class="topline__mid">Independent &amp; reader-funded · <b>18+</b> only</span>
-    <span>Sunday 27 December 2026</span>
+    <span>Nightshift Resource Centre</span>
+    <span class="topline__mid">Independent &amp; educational · <b>18+</b> only</span>
+    <span>Articles · Guides · Product information</span>
   </div>
 </div>
 
 <header class="site-head">
-  <div class="wrap">
+  <div class="wrap site-head__row">
     <a class="brand" href="index.html" aria-label="Nightshift, home">night<em>shift</em><span class="bz" aria-hidden="true">✳</span></a>
-    <nav class="nav" aria-label="Sections">
-      <a href="category.html">Ledger</a>
-      <a href="category.html">Craft</a>
-      <a href="category.html">Platform</a>
-      <a href="category.html">Care</a>
-      <a href="index.html#int-h">Interview</a>
-      <a href="about.html">About</a>
-    </nav>
     <div class="head-tools">
-      <button class="icon-btn" data-search-open aria-label="Search Nightshift" aria-haspopup="dialog">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.4 15.4 5.1 5.1"/></svg>
-      </button>
-      <a class="btn btn--ghost btn--subscribe" href="#newsletter">Subscribe</a>
-      <button class="icon-btn menu-btn" data-menu-open aria-expanded="false" aria-controls="drawer" aria-label="Open menu">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
-      </button>
+      <button class="icon-btn" data-search-open aria-label="Search Nightshift" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.4 15.4 5.1 5.1"/></svg></button>
+      <button class="icon-btn menu-btn" data-menu-open aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+    </div>
+  </div>
+  <div class="site-head__nav">
+    <div class="wrap">
+      <nav class="mainnav" aria-label="Main sections">
+        <a href="business-finance.html">Business & Finance</a><a href="content-creation.html">Content Creation</a><a href="platforms-marketing.html">Platforms & Marketing</a><a href="safety-wellbeing.html">Safety & Wellbeing</a><a href="stories-interviews.html">Stories & Interviews</a><span class="mainnav__sep" aria-hidden="true"></span><a href="dildos.html">Dildos</a><a href="vibrators.html">Vibrators</a><a href="lubricants.html">Lubricants</a><a href="lingerie.html">Lingerie</a><a href="guides.html">Guides</a><a href="about.html">About</a>
+      </nav>
     </div>
   </div>
 </header>
@@ -58,22 +75,22 @@
     <div class="wrap hero__inner">
       <div class="hero__copy">
         <div class="hero__eyebrow">
-          <span class="tag">The Attention Issue</span>
-          <span class="issue">No. 07 — Winter 2026</span>
+          <span class="tag">Nightshift Resource Centre</span>
+          <span class="issue">Featured resource · Adults 18+</span>
         </div>
         <h1 class="hero__title" id="hero-title">
           <span class="l1 thin">The business</span>
           <span class="l2">of being <em>wanted</em>.</span>
         </h1>
-        <p class="hero__deck">A working magazine about money, boundaries and the craft of holding someone’s attention — written for the people who make the adult internet, and for anyone who thinks they already know what that means.</p>
+        <p class="hero__deck">A resource centre for adults who work in, or want to understand, the adult content industry. Clear guides on money, craft, platforms, safety and the products around them — written for people who take the work seriously.</p>
         <div class="hero__meta">
-          <span class="m">Six essays</span><span class="dot"></span>
-          <span class="m">Four interviews</span><span class="dot"></span>
-          <span class="m">One rate-card teardown</span>
+          <span class="m">Practical articles</span><span class="dot"></span>
+          <span class="m">Free templates</span><span class="dot"></span>
+          <span class="m">Product information</span>
         </div>
         <div class="hero__cta">
-          <a class="btn btn--solid" href="article.html">Read the issue <span class="arw">→</span></a>
-          <span class="m">Out now · 96 pages of thinking</span>
+          <a class="btn btn--solid" href="article.html">Read the featured essay <span class="arw">→</span></a>
+          <a class="tlink" href="#categories">Explore all categories <span class="arw">→</span></a>
         </div>
       </div>
 
@@ -81,9 +98,8 @@
         <figure class="hero__plate">
           <div class="plate plate--crop-top">
             <img src="assets/art/window.svg" alt="Low-key portrait study: a figure seen from behind, lit by slatted window light and the warm edge of a lamp." width="1000" height="1250">
-            <figcaption class="hero__caption"><b>Cover study 07</b> — Studio 04, 2:41 a.m.<br>Photo: Mara Voss / Nightshift Archive</figcaption>
+            <figcaption class="hero__caption"><b>Featured essay</b> — What a fan is actually paying for<br>Business &amp; Finance · 5 min read</figcaption>
           </div>
-          <span class="hero__num" aria-hidden="true">07</span>
         </figure>
       </div>
     </div>
@@ -94,21 +110,21 @@
           <span class="rail-item__n">01</span>
           <span>
             <span class="rail-item__title">What a fan is actually paying for</span>
-            <span class="rail-item__cat">The Ledger — 7 min</span>
+            <span class="rail-item__cat">Business &amp; Finance — 5 min</span>
           </span>
         </a>
-        <a class="rail-item" href="category.html#contents">
+        <a class="rail-item" href="guides.html">
           <span class="rail-item__n">02</span>
           <span>
-            <span class="rail-item__title">The 11 p.m. boundary: saying no without losing them</span>
-            <span class="rail-item__cat">Care — 8 min</span>
+            <span class="rail-item__title">Six free templates for the practical parts of the job</span>
+            <span class="rail-item__cat">Guides — downloads</span>
           </span>
         </a>
-        <a class="rail-item" href="#int-h">
+        <a class="rail-item" href="dildos.html">
           <span class="rail-item__n">03</span>
           <span>
-            <span class="rail-item__title">The green room: on selling a point of view, not access</span>
-            <span class="rail-item__cat">Composite — 15 min</span>
+            <span class="rail-item__title">Dildos, Vibrators, Lubricants and Lingerie</span>
+            <span class="rail-item__cat">Product guides — four sections</span>
           </span>
         </a>
       </div>
@@ -125,170 +141,132 @@
     </div>
   </div>
 
+  <section class="section section--cream" id="categories" aria-labelledby="cat-h">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <p class="sec-head__id">No. 01 <i>/</i> Work &amp; craft</p>
+          <h2 class="sec-head__title" id="cat-h">Start with <em>the work</em></h2>
+        </div>
+        <div class="sec-head__aside">Five sections on the business and craft of adult content, plus the guides you can download and use today.<br><a class="tlink" href="guides.html">All guides &amp; templates <span class="arw">→</span></a></div>
+      </div>
+      <div class="rcards">
+        <a class="rcard reveal" style="--d:0ms" href="business-finance.html">
+          <span class="rcard__k">Section 01 · Work · Money</span>
+          <span class="rcard__t">Business & Finance</span>
+          <span class="rcard__d">Pricing, income, budgeting, payments and tax. Practical guidance for running an adult-content business like a business.</span>
+          <span class="rcard__go">Open section <span class="arw">→</span></span>
+        </a><a class="rcard reveal" style="--d:70ms" href="content-creation.html">
+          <span class="rcard__k">Section 02 · Work · Craft</span>
+          <span class="rcard__t">Content Creation</span>
+          <span class="rcard__d">Planning, photography, lighting, editing and presentation. How to make work you are proud to publish.</span>
+          <span class="rcard__go">Open section <span class="arw">→</span></span>
+        </a><a class="rcard reveal" style="--d:140ms" href="platforms-marketing.html">
+          <span class="rcard__k">Section 03 · Work · Reach</span>
+          <span class="rcard__t">Platforms & Marketing</span>
+          <span class="rcard__d">Choosing platforms, building an audience, promoting your work and understanding the numbers behind your reach.</span>
+          <span class="rcard__go">Open section <span class="arw">→</span></span>
+        </a><a class="rcard reveal" style="--d:0ms" href="safety-wellbeing.html">
+          <span class="rcard__k">Section 04 · Work · Care</span>
+          <span class="rcard__t">Safety & Wellbeing</span>
+          <span class="rcard__d">Privacy, security, consent, boundaries and support. Protecting yourself while you work.</span>
+          <span class="rcard__go">Open section <span class="arw">→</span></span>
+        </a><a class="rcard reveal" style="--d:70ms" href="stories-interviews.html">
+          <span class="rcard__k">Section 05 · Work · People</span>
+          <span class="rcard__t">Stories & Interviews</span>
+          <span class="rcard__d">First-hand perspectives from people who work in and around the adult content industry.</span>
+          <span class="rcard__go">Open section <span class="arw">→</span></span>
+        </a><a class="rcard reveal" style="--d:140ms" href="guides.html">
+          <span class="rcard__k">Section 06 · Downloads</span>
+          <span class="rcard__t">Guides &amp; templates</span>
+          <span class="rcard__d">Six plain-text templates for pricing, leaks, boundaries, tax and custom work. Free, no account needed.</span>
+          <span class="rcard__go">Open the guides <span class="arw">→</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section product-band grain" id="products" aria-labelledby="prod-h">
+    <div class="wrap">
+      <div class="sec-head sec-head--dark reveal">
+        <div>
+          <p class="sec-head__id">No. 02 <i>/</i> Product guides</p>
+          <h2 class="sec-head__title" id="prod-h">Products, <em>explained</em></h2>
+        </div>
+        <div class="sec-head__aside">Four independent product categories. Each covers types, materials, features, compatibility and care as content is published.</div>
+      </div>
+      <div class="pcards">
+        <a class="pcard reveal" style="--d:0ms" href="dildos.html">
+          <div class="plate"><img src="assets/art/sculpt.svg" alt="A smooth sculptural form on a dark plinth, lit from one side." width="1000" height="1250"></div>
+          <div class="pcard__body">
+            <span class="pcard__k">Product guide</span>
+            <span class="pcard__t">Dildos</span>
+            <span class="pcard__d">Types, shapes, sizes, materials, features, cleaning and safety.</span>
+            <span class="pcard__go">Explore Dildos <span class="arw">→</span></span>
+          </div>
+        </a><a class="pcard reveal" style="--d:70ms" href="vibrators.html">
+          <div class="plate"><img src="assets/art/glow.svg" alt="A curved form in warm rim light against a dark background, with a soft point of light." width="1000" height="1250"></div>
+          <div class="pcard__body">
+            <span class="pcard__k">Product guide</span>
+            <span class="pcard__t">Vibrators</span>
+            <span class="pcard__d">Designs, motors, controls, power, materials and maintenance.</span>
+            <span class="pcard__go">Explore Vibrators <span class="arw">→</span></span>
+          </div>
+        </a><a class="pcard reveal" style="--d:140ms" href="lubricants.html">
+          <div class="plate"><img src="assets/art/bottle.svg" alt="A glass dropper bottle on a dark table, lit from one side with a warm highlight." width="1000" height="1250"></div>
+          <div class="pcard__body">
+            <span class="pcard__k">Product guide</span>
+            <span class="pcard__t">Lubricants</span>
+            <span class="pcard__d">Water-based, silicone-based and hybrid, ingredients and compatibility.</span>
+            <span class="pcard__go">Explore Lubricants <span class="arw">→</span></span>
+          </div>
+        </a><a class="pcard reveal" style="--d:210ms" href="lingerie.html">
+          <div class="plate"><img src="assets/art/sheer.svg" alt="Ivory silk in soft daylight, falling in wide folds." width="1000" height="1250"></div>
+          <div class="pcard__body">
+            <span class="pcard__k">Product guide</span>
+            <span class="pcard__t">Lingerie</span>
+            <span class="pcard__d">Styles, fabrics, construction, fit, care, styling and photography.</span>
+            <span class="pcard__go">Explore Lingerie <span class="arw">→</span></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <section class="section section--paper" aria-labelledby="lead-h">
     <div class="wrap">
       <div class="sec-head reveal">
         <div>
-          <p class="sec-head__id">No. 01 <i>/</i> The Lead</p>
-          <h2 class="sec-head__title" id="lead-h">This month, <em>the money</em></h2>
+          <p class="sec-head__id">No. 03 <i>/</i> Featured resource</p>
+          <h2 class="sec-head__title" id="lead-h">Read the <em>featured essay</em></h2>
         </div>
-        <div class="sec-head__aside">
-          Issue 07 opens with the number most creators avoid. Not because it’s rude to ask — because nobody ever taught them how.
-          <br><a class="tlink" href="category.html">All essays <span class="arw">→</span></a>
-        </div>
+        <div class="sec-head__aside">The featured essay on pricing creative work, plus full guides in Content Creation, Platforms &amp; Marketing and Safety &amp; Wellbeing.<br><a class="tlink" href="business-finance.html">Business &amp; Finance <span class="arw">→</span></a></div>
       </div>
-
       <div class="lead">
         <div class="lead__media reveal">
-          <span class="lead__badge">Issue 07 / Lead essay</span>
+          <span class="lead__badge">Business &amp; Finance / Essay</span>
           <div class="plate plate--crop-low">
             <img src="assets/art/drapery.svg" alt="Wine-coloured silk in low light, folds catching a narrow band of warm light." width="1800" height="1150">
           </div>
           <div class="lead__cap">
-            <p class="caption">Winter set, studio still. <b>Silk no. 3</b> — photographed at 1/15 sec.</p>
-            <p class="caption" style="text-align:right">No. 07<br>p. 24</p>
+            <p class="caption">Winter set, studio still. <b>Silk study no. 3</b></p>
+            <p class="caption" style="text-align:right">Original<br>illustration</p>
           </div>
         </div>
-
         <div class="lead__body reveal" style="--d:120ms">
-          <p class="kicker kicker--wine">The Ledger — Essay</p>
+          <p class="kicker kicker--wine">Business &amp; Finance — Essay</p>
           <h3 class="lead__title">What a fan is <em>actually</em> paying for</h3>
           <p class="lead__excerpt">It isn’t the photograph. It’s the eight minutes in which someone is thinking only about you. A pricing essay for people who hate the word “pricing”.</p>
           <div class="lead__byline">
-            <span class="av">MV</span>
-            <span>Words by <b>Mara Voss</b><br>Illustration by the Nightshift studio</span>
+            <span class="av">N</span>
+            <span>Words by <b>Nightshift editorial</b><br>Illustration by the Nightshift studio</span>
           </div>
           <div class="lead__actions">
             <a class="btn btn--wine" href="article.html">Read the essay <span class="arw">→</span></a>
-            <span class="lead__read">7 min read</span>
+            <span class="lead__read">5 min read</span>
           </div>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section class="section section--paper" aria-labelledby="disp-h" style="padding-top:clamp(30px,4vw,50px)">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div>
-          <p class="sec-head__id">No. 02 <i>/</i> Dispatches</p>
-          <h2 class="sec-head__title" id="disp-h">Recently <em>filed</em></h2>
-        </div>
-        <div class="sec-head__aside">
-          Short reads, sharp opinions and the occasional useful argument. Filed from group chats, green rooms and 3 a.m. tax spreadsheets.
-          <br><a class="tlink" href="category.html">Browse the archive <span class="arw">→</span></a>
-        </div>
-      </div>
-
-      <div class="ledger reveal">
-        <a class="ledger__row" href="category.html#contents">
-          <span class="ledger__n">001</span>
-          <span class="ledger__title">The 20% platform fee is not your biggest cost</span>
-          <span class="ledger__cat"><b></b>Ledger</span>
-          <span class="ledger__time">6 min</span>
-          <span class="ledger__arw">→</span>
-        </a>
-        <a class="ledger__row" href="category.html#contents">
-          <span class="ledger__n">002</span>
-          <span class="ledger__title">A lighting setup that costs less than a takeaway</span>
-          <span class="ledger__cat"><b></b>Craft</span>
-          <span class="ledger__time">8 min</span>
-          <span class="ledger__arw">→</span>
-        </a>
-        <a class="ledger__row" href="category.html#contents">
-          <span class="ledger__n">003</span>
-          <span class="ledger__title">When the algorithm decides you’re a niche</span>
-          <span class="ledger__cat"><b></b>Platform</span>
-          <span class="ledger__time">5 min</span>
-          <span class="ledger__arw">→</span>
-        </a>
-        <a class="ledger__row" href="category.html#contents">
-          <span class="ledger__n">004</span>
-          <span class="ledger__title">The leak takedown timeline, hour by hour</span>
-          <span class="ledger__cat"><b></b>Care</span>
-          <span class="ledger__time">9 min</span>
-          <span class="ledger__arw">→</span>
-        </a>
-        <a class="ledger__row" href="category.html#contents">
-          <span class="ledger__n">005</span>
-          <span class="ledger__title">How to price a custom without hating yourself</span>
-          <span class="ledger__cat"><b></b>Ledger</span>
-          <span class="ledger__time">7 min</span>
-          <span class="ledger__arw">→</span>
-        </a>
-        <a class="ledger__row" href="category.html#contents">
-          <span class="ledger__n">006</span>
-          <span class="ledger__title">Reading a fan’s first message like a brief</span>
-          <span class="ledger__cat"><b></b>Craft</span>
-          <span class="ledger__time">4 min</span>
-          <span class="ledger__arw">→</span>
-        </a>
-      </div>
-      <div class="ledger__more">
-        <a class="tlink" href="category.html">See all dispatches <span class="arw">→</span></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--aubergine grain" aria-labelledby="int-h">
-    <div class="wrap">
-      <div class="sec-head sec-head--dark reveal">
-        <div>
-          <p class="sec-head__id">No. 03 <i>/</i> The Interview</p>
-          <h2 class="sec-head__title" id="int-h">The <em>green room</em></h2>
-        </div>
-        <div class="sec-head__aside">
-          A composite portrait: three creators, two platforms, names changed. What they agree on is the quiet business of being looked at.
-        </div>
-      </div>
-
-      <div class="interview">
-        <div class="interview__media reveal">
-          <div class="plate plate--tone-ink">
-            <img src="assets/art/room.svg" alt="A dressing-room mirror ringed with warm bulbs, reflected light on a dark table." width="1000" height="1250">
-          </div>
-          <span class="interview__stamp">The Green Room — No. 07</span>
-        </div>
-
-        <div class="interview__body reveal" style="--d:120ms">
-          <span class="interview__quote-mark" aria-hidden="true">“</span>
-          <blockquote class="interview__quote">
-            I stopped selling access and started selling <span style="white-space:nowrap">a point of view.</span>
-            <span class="em2">Composite — name changed</span>
-          </blockquote>
-          <div class="interview__who">
-            <span class="line"></span>
-            <span class="mono">Composite · 15 min read</span>
-          </div>
-          <p class="interview__text">On leaving a management agency, rebuilding a page around a single aesthetic, and why all three now charge more for less content — and sleep better for it.</p>
-          <a class="btn btn--ghost" href="article.html">Read the essay behind it <span class="arw">→</span></a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="numbers grain" aria-label="The numbers">
-    <div class="wrap">
-      <div class="num-item reveal">
-        <p class="num-item__val">68<sup>%</sup></p>
-        <p class="num-item__label">of creators set their first price by guessing</p>
-      </div>
-      <div class="num-item reveal" style="--d:80ms">
-        <p class="num-item__val">2.4<sup>×</sup></p>
-        <p class="num-item__label">median revenue lift after a deliberate, well-communicated price reset</p>
-      </div>
-      <div class="num-item reveal" style="--d:160ms">
-        <p class="num-item__val">1<span style="font-size:.6em"> in </span>3</p>
-        <p class="num-item__label">have had paid content circulated beyond the platform they sold it on</p>
-      </div>
-      <div class="num-item reveal" style="--d:240ms">
-        <p class="num-item__val">41<sup>h</sup></p>
-        <p class="num-item__label">a month spent on admin by the average page owner. Unpaid.</p>
-      </div>
-      <p class="numbers__source">
-        <span>Illustrative sample figures for this demonstration edition — not survey data</span>
-        <span>Figures are indicative, not guarantees</span>
-      </p>
     </div>
   </section>
 
@@ -299,12 +277,8 @@
           <p class="sec-head__id">No. 04 <i>/</i> The Field Guide</p>
           <h2 class="sec-head__title" id="guide-h">Useful <em>by design</em></h2>
         </div>
-        <div class="sec-head__aside">
-          Templates, scripts and calculators with the edges sanded off. No funnels, no “value bombs”, no one calling you a brand.
-          <br><a class="tlink" href="guide.html">Open the guide <span class="arw">→</span></a>
-        </div>
+        <div class="sec-head__aside">Templates, scripts and calculators you can open, edit and keep. No account needed, no email required.<br><a class="tlink" href="guides.html">Open the Field Guide <span class="arw">→</span></a></div>
       </div>
-
       <div class="guide">
         <div class="guide__media reveal">
           <div class="plate">
@@ -312,30 +286,27 @@
           </div>
           <span class="guide__note">The desk, 2:09 a.m. — everything you need, nothing you don’t</span>
         </div>
-
         <div class="guide__list reveal" style="--d:100ms">
-          <a class="guide-item" href="guide.html">
+          <a class="guide-item" href="guides.html#templates">
             <span class="guide-item__n">01</span>
             <span>
               <span class="guide-item__title">The rate card, rebuilt</span>
-              <span class="guide-item__desc">One page, three columns: what you do once, what you made once, and what you sell twice. The number at the bottom is the one you quote.</span>
-              <span class="guide-item__meta"><i>TXT</i> · 3 pages · Nov 2026</span>
+              <span class="guide-item__desc">Separates your time, your archive and your attention, with the formula most creators skip.</span>
+              <span class="guide-item__meta"><i>TXT</i> · 3 pages</span>
             </span>
-          </a>
-          <a class="guide-item" href="guide.html">
+          </a><a class="guide-item" href="guides.html#templates">
             <span class="guide-item__n">02</span>
             <span>
               <span class="guide-item__title">The 48-hour leak plan</span>
-              <span class="guide-item__desc">Who to contact, what to write, and what not to say in the first message. A calm, ordered checklist for a bad day.</span>
-              <span class="guide-item__meta"><i>TXT</i> · 2 pages · Nov 2026</span>
+              <span class="guide-item__desc">Who to contact, what to write, and what not to say in the first message. Written as a checklist, not as legal advice.</span>
+              <span class="guide-item__meta"><i>TXT</i> · 2 pages</span>
             </span>
-          </a>
-          <a class="guide-item" href="guide.html">
+          </a><a class="guide-item" href="guides.html#templates">
             <span class="guide-item__n">03</span>
             <span>
               <span class="guide-item__title">Scripts for saying no</span>
-              <span class="guide-item__desc">Twelve replies for the request you don’t want to answer — from the warmly polite to the last one you’ll ever send.</span>
-              <span class="guide-item__meta"><i>TXT</i> · 1 page · Nov 2026</span>
+              <span class="guide-item__desc">Twelve replies for the request you do not want to answer, from warmly polite to final.</span>
+              <span class="guide-item__meta"><i>TXT</i> · 1 page</span>
             </span>
           </a>
         </div>
@@ -343,110 +314,19 @@
     </div>
   </section>
 
-  <section class="section section--paper" aria-labelledby="op-h">
+  <section class="section section--wine-deep grain" aria-labelledby="about-h">
     <div class="wrap">
-      <div class="sec-head reveal">
-        <div>
-          <p class="sec-head__id">No. 05 <i>/</i> Opinion</p>
-          <h2 class="sec-head__title" id="op-h">Two <em>arguments</em></h2>
-        </div>
-        <div class="sec-head__aside">Columns are the opinion of the writer, not the masthead. That’s rather the point of having them.</div>
-      </div>
-
-      <div class="columns">
-        <article class="column reveal">
-          <p class="column__kicker"><span class="rule"></span>The Craft</p>
-          <h3 class="column__title">The best content is <em>badly lit</em> on purpose</h3>
-          <p class="column__stand">Lighting is a language. Most creators are still shouting.</p>
-          <div class="column__text">
-            <p>There is a particular kind of photograph that makes a page look expensive without making it look like anybody else’s. It is rarely the one with the most light in it. It is the one where the light has been allowed to fail somewhere — to fall off a shoulder, to leave the corner of a room in the dark, to let a face be half a rumour.</p>
-            <p>Beginners add light. Professionals take it away. If you learn only one technical skill this year, learn where to put the shadow.</p>
+      <div class="interview" style="grid-template-columns:minmax(0,4fr) minmax(0,8fr)">
+        <div class="interview__media reveal" style="max-width:420px">
+          <div class="plate plate--crop-top">
+            <img src="assets/art/room.svg" alt="A dressing-room mirror ringed with warm bulbs, reflected light on a dark table." width="1000" height="1250">
           </div>
-          <p class="column__by"><span class="av">IM</span>Ines Marlow · contributing editor</p>
-        </article>
-
-        <article class="column reveal" style="--d:120ms">
-          <p class="column__kicker"><span class="rule"></span>The Ledger</p>
-          <h3 class="column__title">Stop calling it <em>passive</em> income</h3>
-          <p class="column__stand">There is nothing passive about being available.</p>
-          <div class="column__text">
-            <p>The phrase survives because it flatters the buyer of the dream: money arriving while you sleep. What actually arrives while you sleep is a queue of messages, a subscriber who wants to know why you didn’t reply, and a platform email about a payout threshold.</p>
-            <p>Call it what it is — a service business with unusual hours — and your pricing, your boundaries and your Saturdays all get easier to defend.</p>
-          </div>
-          <p class="column__by"><span class="av">DO</span>Daniel Okafor · columnist</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--bone" aria-labelledby="arch-h" style="padding-top:clamp(44px,5.5vw,76px)">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div>
-          <p class="sec-head__id">No. 06 <i>/</i> From the archive</p>
-          <h2 class="sec-head__title" id="arch-h">Still <em>worth your time</em></h2>
         </div>
-        <div class="sec-head__aside">Six issues of back catalogue, and the pieces readers keep returning to. In this demonstration edition they are listed, not linked.</div>
-      </div>
-
-      <div class="rail">
-        <div class="rail__scroll">
-          <a class="rail-card" href="category.html#contents">
-            <div class="plate plate--crop-high plate--tone-wine"><img src="assets/art/window.svg" alt="Dark portrait study lit by window light."></div>
-            <p class="rail-card__cat"><span>No. 06</span><span>Care</span></p>
-            <h3 class="rail-card__title">The Burnout Issue: working less without disappearing</h3>
-          </a>
-          <a class="rail-card" href="category.html#contents">
-            <div class="plate plate--crop-low"><img src="assets/art/drapery.svg" alt="Abstract wine-toned silk folds."></div>
-            <p class="rail-card__cat"><span>No. 05</span><span>Ledger</span></p>
-            <h3 class="rail-card__title">Ask for the money: a script for the awkward part</h3>
-          </a>
-          <a class="rail-card" href="category.html#contents">
-            <div class="plate"><img src="assets/art/studio.svg" alt="Warm still life of a desk at night."></div>
-            <p class="rail-card__cat"><span>No. 04</span><span>Craft</span></p>
-            <h3 class="rail-card__title">The faceless economy is bigger than you think</h3>
-          </a>
-          <a class="rail-card" href="category.html#contents">
-            <div class="plate plate--crop-top"><img src="assets/art/room.svg" alt="Dressing-room mirror with warm bulbs."></div>
-            <p class="rail-card__cat"><span>No. 03</span><span>Interview</span></p>
-            <h3 class="rail-card__title">A room of one’s own: the creators building studios</h3>
-          </a>
-          <a class="rail-card" href="category.html#contents">
-            <div class="plate plate--type" aria-hidden="true">
-              <span class="type-n">02</span>
-              <span class="type-r"></span>
-              <span class="type-t">Platform / Payouts</span>
-            </div>
-            <p class="rail-card__cat"><span>No. 02</span><span>Platform</span></p>
-            <h3 class="rail-card__title">What the payout change actually means for you</h3>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="newsletter grain" id="newsletter" aria-labelledby="nl-h">
-    <div class="wrap">
-      <div class="reveal">
-        <p class="kicker kicker--champagne">The Nightcap — every Thursday</p>
-        <h2 class="newsletter__title" id="nl-h">One good idea,<br><em>after hours.</em></h2>
-        <p class="newsletter__deck">A short letter about the business of being wanted. One idea, one tool, one thing worth reading. No funnels.</p>
-        <form class="newsletter__form" data-newsletter novalidate>
-          <div class="field">
-            <label class="sr" for="nl-email">Your email address</label>
-            <input id="nl-email" type="email" name="email" placeholder="you@somewhere.com" required autocomplete="email">
-            <button type="submit">Subscribe <span class="arw">→</span></button>
-          </div>
-          <p class="newsletter__ok" role="status" aria-live="polite"></p>
-          <p class="newsletter__fine">By subscribing you confirm you are 18 or older. One email a week. Unsubscribe in one click. We never sell the list.</p>
-        </form>
-      </div>
-
-      <div class="newsletter__stamp reveal" style="--d:140ms" aria-hidden="true">
-        <div>
-          <p class="nl-n">N°07</p>
-          <p class="nl-t">The Nightcap</p>
-          <p class="nl-s">“For people who work while the city sleeps.”</p>
+        <div class="reveal" style="--d:120ms">
+          <p class="kicker kicker--champagne">About Nightshift</p>
+          <h2 class="sec-head__title" id="about-h" style="margin:.5em 0 .55em">An independent resource, <em style="color:var(--champagne)">not an agency</em>.</h2>
+          <p class="interview__text" style="max-width:36rem">Nightshift exists to answer the useful questions about the adult content industry and adult products: money, craft, platforms, safety and the things people buy. We are not an agency, a platform or a shop. The information is free, and it is written for adults.</p>
+          <a class="btn btn--ghost" href="about.html">About Nightshift <span class="arw">→</span></a>
         </div>
       </div>
     </div>
@@ -458,41 +338,39 @@
   <div class="wrap">
     <div class="site-foot__grid">
       <div>
-        <a class="brand" href="index.html">night<em>shift</em><span class="bz">✳</span></a>
-        <p class="site-foot__blurb">An independent working magazine for the adult creator economy. Money, craft, platforms and care — reported properly, written like adults.</p>
+        <a class="brand" href="index.html" aria-label="Nightshift, home">night<em>shift</em><span class="bz" aria-hidden="true">✳</span></a>
+        <p class="site-foot__blurb">An independent resource centre for the adult content industry and adult products. Clear, educational information for adults aged 18 and over.</p>
         <span class="site-foot__badge">18+ · Adult industry resource</span>
-        <p class="site-foot__note">Demonstration edition — a design prototype. Bylines are pen names; figures, quotes and the masthead are illustrative.</p>
+        <p class="site-foot__note">Nightshift publishes general education, not legal, financial or medical advice. Product coverage is independent. Affiliate links, where used, are disclosed in the article that contains them.</p>
       </div>
       <div class="foot-col">
-        <h4>Sections</h4>
-        <a href="category.html">The Ledger</a>
-        <a href="category.html">The Craft</a>
-        <a href="category.html">Platform</a>
-        <a href="category.html">Care</a>
-        <a href="index.html#int-h">Interviews</a>
-        <a href="guide.html">Field Guide</a>
+        <h4>Work &amp; craft</h4>
+        <a href="business-finance.html">Business &amp; Finance</a>
+        <a href="content-creation.html">Content Creation</a>
+        <a href="platforms-marketing.html">Platforms &amp; Marketing</a>
+        <a href="safety-wellbeing.html">Safety &amp; Wellbeing</a>
+        <a href="stories-interviews.html">Stories &amp; Interviews</a>
+        <a href="guides.html">Guides &amp; templates</a>
       </div>
       <div class="foot-col">
-        <h4>Publication</h4>
+        <h4>Products &amp; care</h4>
+        <a href="dildos.html">Dildos</a>
+        <a href="vibrators.html">Vibrators</a>
+        <a href="lubricants.html">Lubricants</a>
+        <a href="lingerie.html">Lingerie</a>
+      </div>
+      <div class="foot-col">
+        <h4>Nightshift</h4>
         <a href="about.html">About Nightshift</a>
-        <a href="about.html">Masthead</a>
-        <a href="about.html">Submissions</a>
-        <a href="about.html">Ethics &amp; corrections</a>
-        <a href="about.html">Contact</a>
-      </div>
-      <div class="foot-col">
-        <h4>Legal</h4>
-        <a href="about.html">Terms of use</a>
-        <a href="about.html">Privacy</a>
-        <a href="about.html">Cookie settings</a>
-        <a href="about.html">18+ policy</a>
-        <a href="about.html">Accessibility</a>
+        <a href="about.html#standards">Editorial standards</a>
+        <a href="about.html#privacy">Privacy &amp; age confirmation</a>
+        <a href="article.html">Featured essay</a>
+        <a href="guides.html#templates">Free templates</a>
       </div>
     </div>
-
     <div class="site-foot__mast">
-      <span>© <span data-year>2026</span> Nightshift Media</span>
-      <span>Set in Fraunces &amp; Instrument Sans</span>
+      <span>© <span data-year>2026</span> Nightshift</span>
+      <span>Set in Fraunces, Instrument Sans &amp; Spline Sans Mono</span>
       <span>Made for adults, by adults</span>
       <a href="#main">Back to top ↑</a>
     </div>
@@ -503,52 +381,41 @@
 <div class="search" data-search aria-hidden="true" role="dialog" aria-modal="true" aria-label="Search Nightshift">
   <div class="wrap search__wrap">
     <div class="search__top">
-      <p class="search__brand">night<em>shift</em><i>Search the archive</i></p>
-      <button class="icon-btn" data-search-close aria-label="Close search">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
-      </button>
+      <p class="search__brand">night<em>shift</em><i>Search the resource centre</i></p>
+      <button class="icon-btn" data-search-close aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
     </div>
     <div class="search__body">
-      <label class="search__label" for="search-input">Search essays, interviews and templates</label>
-      <input id="search-input" type="search" placeholder="pricing, payouts, boundaries…" autocomplete="off" data-search-input>
+      <label class="search__label" for="search-input">Search articles, sections and guides</label>
+      <input id="search-input" type="search" placeholder="pricing, lighting, safety, lingerie…" autocomplete="off" data-search-input>
       <div class="search__suggest">
         <span>Try</span>
         <button type="button" data-q="pricing">Pricing</button>
-        <button type="button" data-q="payouts">Payouts</button>
-        <button type="button" data-q="tax">Tax</button>
-        <button type="button" data-q="care">Care</button>
+        <button type="button" data-q="lighting">Lighting</button>
+        <button type="button" data-q="safety">Safety</button>
+        <button type="button" data-q="lingerie">Lingerie</button>
       </div>
       <p class="search__count" data-search-count aria-live="polite"></p>
       <ul class="search__results" data-search-results></ul>
     </div>
     <div class="search__foot">
       <span>Press Esc to close · / to open</span>
-      <span>Issue 07 — Winter 2026</span>
+      <span>Nightshift Resource Centre</span>
     </div>
   </div>
 </div>
 
 <div class="drawer" id="drawer" aria-hidden="true">
   <div class="drawer__top">
-    <a class="brand" href="index.html">night<em>shift</em><span class="bz">✳</span></a>
-    <button class="icon-btn" data-menu-close aria-label="Close menu">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
-    </button>
+    <a class="brand" href="index.html" aria-label="Nightshift, home">night<em>shift</em><span class="bz" aria-hidden="true">✳</span></a>
+    <button class="icon-btn" data-menu-close aria-label="Close menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
   </div>
   <nav class="drawer__links" aria-label="Mobile sections">
-    <a href="category.html">The Ledger <span>01</span></a>
-    <a href="category.html">The Craft <span>02</span></a>
-    <a href="category.html">Platform <span>03</span></a>
-    <a href="category.html">Care <span>04</span></a>
-    <a href="index.html#int-h">Interviews <span>05</span></a>
-    <a href="about.html">About <span>06</span></a>
+    <a href="business-finance.html">Business & Finance <span>01</span></a><a href="content-creation.html">Content Creation <span>02</span></a><a href="platforms-marketing.html">Platforms & Marketing <span>03</span></a><a href="safety-wellbeing.html">Safety & Wellbeing <span>04</span></a><a href="stories-interviews.html">Stories & Interviews <span>05</span></a><a href="dildos.html">Dildos <span>06</span></a><a href="vibrators.html">Vibrators <span>07</span></a><a href="lubricants.html">Lubricants <span>08</span></a><a href="lingerie.html">Lingerie <span>09</span></a><a href="guides.html">Guides <span>10</span></a><a href="about.html">About <span>11</span></a>
   </nav>
   <div class="drawer__foot">
-    <a class="btn btn--solid" href="#newsletter">Subscribe — it’s free <span class="arw">→</span></a>
-    <p class="newsletter__fine">Issue 07 · Winter 2026 · 18+ only</p>
+    <p class="newsletter__fine">Nightshift Resource Centre · 18+ only</p>
   </div>
 </div>
-
-<script src="assets/js/site.js" defer></script>
+<script src="assets/js/site.js?v=11" defer></script>
 </body>
 </html>

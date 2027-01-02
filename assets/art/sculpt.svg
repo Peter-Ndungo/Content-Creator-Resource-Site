@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1250" width="1000" height="1250" role="img">
+  <defs>
+    <linearGradient id="sbg" x1=".1" y1="0" x2=".9" y2="1">
+      <stop offset="0" stop-color="#2A1320"/>
+      <stop offset=".5" stop-color="#150B10"/>
+      <stop offset="1" stop-color="#070405"/>
+    </linearGradient>
+    <radialGradient id="sglow" cx=".72" cy=".16" r=".6">
+      <stop offset="0" stop-color="#E8B48A" stop-opacity=".38"/>
+      <stop offset=".55" stop-color="#A14E5C" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#A14E5C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sform" x1="1" y1="0" x2="0" y2=".7">
+      <stop offset="0" stop-color="#F2C4A2" stop-opacity=".92"/>
+      <stop offset=".3" stop-color="#B65F6C" stop-opacity=".78"/>
+      <stop offset=".75" stop-color="#4C1524"/>
+      <stop offset="1" stop-color="#1B0A11"/>
+    </linearGradient>
+    <linearGradient id="srim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFE1BE" stop-opacity="0"/>
+      <stop offset=".55" stop-color="#FFE1BE" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#FFE1BE" stop-opacity=".1"/>
+    </linearGradient>
+    <radialGradient id="svig" cx=".5" cy=".44" r=".82">
+      <stop offset=".4" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".7"/>
+    </radialGradient>
+    <filter id="ssoft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="20"/></filter>
+    <filter id="sgrain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="4" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".18"/></feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1000" height="1250" fill="url(#sbg)"/>
+  <rect width="1000" height="1250" fill="url(#sglow)"/>
+
+  <!-- plinth -->
+  <path d="M140 1040 H860 L900 1250 H100 L140 1040 Z" fill="#0A0608"/>
+  <path d="M140 1040 H860" stroke="#C9A96B" stroke-opacity=".28" stroke-width="2"/>
+
+  <!-- soft shadow -->
+  <ellipse cx="560" cy="1044" rx="230" ry="26" fill="#000" opacity=".55" filter="url(#ssoft)"/>
+
+  <!-- sculptural form -->
+  <g>
+    <path d="M520 1034 C455 1034 430 980 440 906 C452 820 486 764 492 648 C496 566 466 500 470 408 C474 300 520 226 568 214 C614 203 650 250 646 330 C642 412 600 470 594 560 C588 654 628 724 636 820 C644 932 610 1034 520 1034 Z" fill="url(#sform)"/>
+    <path d="M568 214 C614 203 650 250 646 330 C642 412 600 470 594 560 C588 654 628 724 636 820 C644 932 610 1034 520 1034" fill="none" stroke="url(#srim)" stroke-width="7" stroke-linecap="round" opacity=".9"/>
+    <path d="M520 1034 C455 1034 430 980 440 906 C452 820 486 764 492 648" fill="none" stroke="#3A0F1D" stroke-width="5" opacity=".55"/>
+    <path d="M548 260 C572 320 564 402 540 470" fill="none" stroke="#FFE1BE" stroke-width="3" stroke-linecap="round" opacity=".35"/>
+  </g>
+
+  <!-- base ring -->
+  <ellipse cx="540" cy="1028" rx="116" ry="30" fill="none" stroke="#C9A96B" stroke-opacity=".34" stroke-width="2"/>
+  <ellipse cx="540" cy="1028" rx="118" ry="32" fill="none" stroke="#0A0608" stroke-width="10" opacity=".55"/>
+
+  <rect width="1000" height="1250" fill="url(#svig)"/>
+  <rect width="1000" height="1250" filter="url(#sgrain)" style="mix-blend-mode:overlay" opacity=".5"/>
+</svg>

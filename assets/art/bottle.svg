@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1250" width="1000" height="1250" role="img">
+  <defs>
+    <linearGradient id="bbg" x1=".15" y1="0" x2=".9" y2="1">
+      <stop offset="0" stop-color="#1E1218"/>
+      <stop offset=".5" stop-color="#0F090C"/>
+      <stop offset="1" stop-color="#050304"/>
+    </linearGradient>
+    <radialGradient id="bglow" cx=".3" cy=".2" r=".62">
+      <stop offset="0" stop-color="#F0C79B" stop-opacity=".32"/>
+      <stop offset=".55" stop-color="#C9A96B" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#C9A96B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bglass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3A1824" stop-opacity=".85"/>
+      <stop offset=".28" stop-color="#D9A47C" stop-opacity=".55"/>
+      <stop offset=".5" stop-color="#FBE6CC" stop-opacity=".75"/>
+      <stop offset=".78" stop-color="#8A4B52" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#2A1019" stop-opacity=".9"/>
+    </linearGradient>
+    <linearGradient id="bliquid" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#E9C48E" stop-opacity=".55"/>
+      <stop offset=".6" stop-color="#DBBF61" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#FBE6CC" stop-opacity=".18"/>
+    </linearGradient>
+    <linearGradient id="bcap" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#120A0C"/>
+      <stop offset=".55" stop-color="#4A2A30"/>
+      <stop offset=".8" stop-color="#C9A96B"/>
+      <stop offset="1" stop-color="#1A0E11"/>
+    </linearGradient>
+    <radialGradient id="bvig" cx=".5" cy=".44" r=".82">
+      <stop offset=".4" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".72"/>
+    </radialGradient>
+    <filter id="bsoft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="22"/></filter>
+    <filter id="bgrain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="4" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".18"/></feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1000" height="1250" fill="url(#bbg)"/>
+  <rect width="1000" height="1250" fill="url(#bglow)"/>
+
+  <!-- table -->
+  <path d="M0 1032 H1000" stroke="#C9A96B" stroke-opacity=".24" stroke-width="2"/>
+  <ellipse cx="520" cy="1032" rx="180" ry="22" fill="#000" opacity=".6" filter="url(#bsoft)"/>
+
+  <!-- dropper cap -->
+  <rect x="458" y="150" width="104" height="120" rx="10" fill="url(#bcap)"/>
+  <rect x="474" y="270" width="72" height="58" rx="6" fill="#1A0E11"/>
+  <path d="M458 150 C458 116 500 96 520 66 C540 96 582 116 582 150 Z" fill="url(#bcap)"/>
+
+  <!-- bottle body -->
+  <path d="M430 328 C430 316 444 308 458 308 H562 C576 308 590 316 590 328 V900 C590 950 560 992 520 992 C480 992 430 950 430 900 Z" fill="url(#bglass)" opacity=".9"/>
+  <path d="M446 416 H574 V892 C574 928 552 962 520 962 C488 962 446 928 446 892 Z" fill="url(#bliquid)"/>
+  <path d="M446 416 H574" stroke="#FBE6CC" stroke-opacity=".55" stroke-width="2"/>
+  <path d="M458 330 V900 C458 932 478 962 508 978" fill="none" stroke="#FBE6CC" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+  <path d="M566 330 V890 C566 920 548 950 528 968" fill="none" stroke="#120A0C" stroke-width="6" stroke-linecap="round" opacity=".45"/>
+
+  <!-- label -->
+  <rect x="470" y="560" width="96" height="150" fill="none" stroke="#C9A96B" stroke-opacity=".5"/>
+  <path d="M490 604 H546 M490 626 H532 M490 662 H540" stroke="#FBE6CC" stroke-opacity=".5" stroke-width="3"/>
+
+  <!-- dropper pipette inside -->
+  <path d="M520 330 V860" stroke="#120A0C" stroke-width="3" opacity=".35"/>
+  <circle cx="520" cy="868" r="7" fill="#FBE6CC" opacity=".75"/>
+
+  <!-- light ribbon -->
+  <path d="M340 300 C250 520 260 800 380 1000" fill="none" stroke="#F0C79B" stroke-opacity=".12" stroke-width="24" filter="url(#bsoft)"/>
+
+  <rect width="1000" height="1250" fill="url(#bvig)"/>
+  <rect width="1000" height="1250" filter="url(#bgrain)" style="mix-blend-mode:overlay" opacity=".5"/>
+</svg>
