@@ -4,14 +4,20 @@
    age gate, compact hero, responsive and reduced-motion rules.
    ============================================================ */
 
-/* ---------- header: brand row + navigation row ---------- */
+/* ---------- header: brand row + two-level navigation ---------- */
 .site-head{position:relative;top:auto}
-.site-head__row{display:flex;align-items:center;justify-content:space-between;gap:18px;height:68px}
+.site-head__row{display:flex;align-items:center;justify-content:space-between;gap:18px;height:64px}
 .site-head__row .brand{flex:none}
 .head-tools{margin-left:auto}
+.menu-btn{display:none}
 .site-head__nav{border-top:1px solid rgba(244,238,228,.1)}
-.site-head__nav .wrap{display:flex;align-items:center;height:auto;gap:0;padding:10px 0}
-.mainnav{display:flex;flex-wrap:wrap;align-items:center;gap:.35em 1em;width:100%}
+.site-head__nav .wrap{display:block;height:auto;gap:0;padding:0}
+.site-head__main{padding:11px 0}
+.site-head__sub{border-top:1px solid rgba(244,238,228,.08);background:rgba(244,238,228,.025)}
+.mainnav{
+  display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;
+  gap:clamp(12px,1.6vw,30px);width:100%;
+}
 .mainnav a{
   position:relative;font-size:.72rem;letter-spacing:.07em;text-transform:uppercase;
   color:rgba(244,238,228,.72);padding:.3em 0;transition:color .2s;white-space:nowrap;
@@ -20,7 +26,15 @@
 .mainnav a:hover,.mainnav a[aria-current="page"]{color:var(--cream)}
 .mainnav a:hover::after,.mainnav a[aria-current="page"]::after{width:100%}
 .mainnav a[aria-current="page"]{color:var(--champagne)}
-.mainnav__sep{width:1px;height:14px;background:rgba(244,238,228,.22);flex:none;margin:0 .15em}
+.mainnav--products{
+  display:grid;grid-template-columns:auto repeat(4,minmax(0,1fr));
+  align-items:center;gap:clamp(14px,2vw,28px);padding:8px 0;
+}
+.mainnav--products a{color:rgba(244,238,228,.8)}
+.mainnav__label{
+  font-family:var(--mono);font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--champagne);white-space:nowrap;padding-right:clamp(6px,1.6vw,26px);
+}
 
 /* compact hero so the eyebrow follows the header closely */
 .hero__inner{padding-top:clamp(22px,2.8vw,40px);min-height:0;align-items:start}
@@ -181,14 +195,18 @@ body.age-locked{overflow:hidden}
 .drawer__links{margin-top:14px}
 .drawer__links a{font-size:clamp(1.3rem,5.4vw,1.85rem);padding:.3em 0}
 .drawer__links a span{font-family:var(--mono);font-size:.54rem;letter-spacing:.14em;color:var(--champagne);opacity:.8}
+.drawer__label{
+  font-family:var(--mono);font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--champagne);margin-top:1.1em;padding:0 0 .5em;border-bottom:1px solid rgba(244,238,228,.14);
+}
 
 /* ---------- reading page tweaks ---------- */
 .art-head__byline-plain{font-size:.9rem;color:rgba(244,238,228,.82)}
 .art-end{grid-template-columns:minmax(0,1fr) auto}
 
 /* ---------- responsive ---------- */
-@media (max-width:1359px){
-  .mainnav{display:none}
+@media (max-width:1023px){
+  .site-head__nav{display:none}
   .menu-btn{display:grid}
 }
 @media (max-width:1180px){

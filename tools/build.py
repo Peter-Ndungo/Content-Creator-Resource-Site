@@ -42,10 +42,10 @@ def head(title, description, og_type="website"):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 {FONT_LINK}
-<link rel="stylesheet" href="assets/css/site.css?v=11">
-<link rel="stylesheet" href="assets/css/home.css?v=11">
-<link rel="stylesheet" href="assets/css/pages.css?v=11">
-<link rel="stylesheet" href="assets/css/redesign.css?v=11">
+<link rel="stylesheet" href="assets/css/site.css?v=12">
+<link rel="stylesheet" href="assets/css/home.css?v=12">
+<link rel="stylesheet" href="assets/css/pages.css?v=12">
+<link rel="stylesheet" href="assets/css/redesign.css?v=12">
 <noscript><style>.reveal{{opacity:1;transform:none}}</style></noscript>
 </head>'''
 
@@ -60,14 +60,11 @@ MENU_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-wi
 
 
 def header(active):
-    links = []
-    sep_done = False
-    for label, href, is_product in NAV:
-        if is_product and not sep_done:
-            links.append('<span class="mainnav__sep" aria-hidden="true"></span>')
-            sep_done = True
+    def link(label, href):
         cur = ' aria-current="page"' if href == active else ""
-        links.append(f'<a href="{href}"{cur}>{label}</a>')
+        return f'<a href="{href}"{cur}>{label}</a>'
+    sections = [link(label, href) for label, href, p in NAV if not p]
+    products = [link(label, href) for label, href, p in NAV if p]
     return f'''
 <a class="skip" href="#main">Skip to content</a>
 
@@ -88,9 +85,15 @@ def header(active):
     </div>
   </div>
   <div class="site-head__nav">
-    <div class="wrap">
+    <div class="wrap site-head__main">
       <nav class="mainnav" aria-label="Main sections">
-        {''.join(links)}
+        {''.join(sections)}
+      </nav>
+    </div>
+    <div class="wrap site-head__sub">
+      <nav class="mainnav mainnav--products" aria-label="Product categories">
+        <span class="mainnav__label" aria-hidden="true">Products</span>
+        {''.join(products)}
       </nav>
     </div>
   </div>
@@ -126,8 +129,11 @@ SEARCH_OVERLAY = f'''
 
 
 def drawer(active):
+    ordered = [n for n in NAV if not n[2]] + [n for n in NAV if n[2]]
     links = []
-    for i, (label, href, _p) in enumerate(NAV, 1):
+    for i, (label, href, is_product) in enumerate(ordered, 1):
+        if is_product and i == len([n for n in NAV if not n[2]]) + 1:
+            links.append('<p class="drawer__label">Products</p>')
         cur = ' aria-current="page"' if href == active else ""
         links.append(f'<a href="{href}"{cur}>{label} <span>{i:02d}</span></a>')
     return f'''
