@@ -20,8 +20,6 @@ NAV = [
     ("About", "about.html", False),
 ]
 
-DOWNLOAD_DIR = "assets/downloads/"
-
 TEMPLATES = [
     ("01", "rate-card.txt", "The rate card, rebuilt", "TXT · 3 pages",
      "Separates your time, your archive and your attention, with the formula most creators skip."),
@@ -58,7 +56,6 @@ CATS = [
                 "href": "article.html",
                 "kicker": "Business & Finance · Essay",
                 "desc": "The quiet maths of pricing a page: what a subscriber buys, what it costs to deliver, the discount trap, and a calm way to raise your price without losing the room.",
-                "meta": ["Essay", "5 min read"],
                 "img": "assets/art/drapery.svg",
                 "alt": "Wine-coloured silk folds in low light.",
                 "cta": "Read the essay",
@@ -113,7 +110,6 @@ CATS = [
                 "href": "planning-a-shoot.html",
                 "kicker": "Content Creation · Craft guide",
                 "desc": "A repeatable way to plan a shoot around one light source, six frames and the time you actually have — with a 90-minute schedule and an edit with restraint.",
-                "meta": ["Craft guide", "6 min read"],
                 "img": "assets/art/studio.svg",
                 "alt": "A quiet work desk at night: books, a mug, a notebook and a phone glowing warmly under a lamp.",
                 "cta": "Read the guide",
@@ -169,7 +165,6 @@ CATS = [
                 "href": "choosing-a-platform.html",
                 "kicker": "Platforms & Marketing · Working guide",
                 "desc": "Reach is the easy number to compare. Payout terms, rule risk and an exit you can use should decide where you publish.",
-                "meta": ["Working guide", "6 min read"],
                 "img": "assets/art/room.svg",
                 "alt": "A dressing-room mirror ringed with warm bulbs, reflected light on a dark table.",
                 "cta": "Read the guide",
@@ -225,7 +220,6 @@ CATS = [
                 "href": "handling-a-leak.html",
                 "kicker": "Safety & Wellbeing · Practical guide",
                 "desc": "A calm order of events for the first 48 hours: preserve evidence, ask for removal, do not pay a blackmailer, and find support.",
-                "meta": ["Practical guide", "6 min read"],
                 "img": "assets/art/glass.svg",
                 "alt": "A single glass of red wine on a dark table, lit from one side.",
                 "cta": "Read the guide",
@@ -504,5 +498,5 @@ CATS = [
 ]
 
 CATS_BY_SLUG = {c["slug"]: c for c in CATS}
-RESOURCE_SLUGS = ["business-finance", "content-creation", "platforms-marketing", "safety-wellbeing", "stories-interviews"]
-PRODUCT_SLUGS = ["dildos", "vibrators", "lubricants", "lingerie"]
+RESOURCE_SLUGS = [c["slug"] for c in CATS if not c.get("product")]
+PRODUCT_SLUGS = [c["slug"] for c in CATS if c.get("product")]

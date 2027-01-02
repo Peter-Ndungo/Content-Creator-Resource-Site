@@ -68,10 +68,6 @@ def header(active):
             sep_done = True
         cur = ' aria-current="page"' if href == active else ""
         links.append(f'<a href="{href}"{cur}>{label}</a>')
-    drawer_links = []
-    for i, (label, href, _p) in enumerate(NAV, 1):
-        cur = ' aria-current="page"' if href == active else ""
-        drawer_links.append(f'<a href="{href}"{cur}>{label} <span>{i:02d}</span></a>')
     return f'''
 <a class="skip" href="#main">Skip to content</a>
 
@@ -219,11 +215,10 @@ def footer():
 </footer>'''
 
 
-def shell(title, description, active, body, og_type="website", extra_class="", progress=False):
+def shell(title, description, active, body, og_type="website", progress=False):
     prog = '<div class="progress" aria-hidden="true"></div>\n' if progress else ''
-    body_class = f' class="{extra_class}"' if extra_class else ''
     return f'''{head(title, description, og_type)}
-<body{body_class}>
+<body>
 {AGE_GATE}
 {header(active)}
 
@@ -286,11 +281,16 @@ def article_minutes(body_file):
         return reading_minutes(f.read())
 
 
+def plain_title(html_title):
+    return html_lib.unescape(re.sub(r"<[^>]+>", "", html_title))
+
+
 # =====================================================================
 # HOME
 # =====================================================================
 
 def build_home():
+    essay_min = article_minutes(ARTICLES_BY_FILE["article.html"]["body_file"])
     rc_cards = []
     for i, slug in enumerate(RESOURCE_SLUGS, 1):
         c = CATS_BY_SLUG[slug]
@@ -365,7 +365,7 @@ def build_home():
         <figure class="hero__plate">
           <div class="plate plate--crop-top">
             <img src="assets/art/window.svg" alt="Low-key portrait study: a figure seen from behind, lit by slatted window light and the warm edge of a lamp." width="1000" height="1250">
-            <figcaption class="hero__caption"><b>Featured essay</b> — What a fan is actually paying for<br>Business &amp; Finance · 5 min read</figcaption>
+            <figcaption class="hero__caption"><b>Featured essay</b> — What a fan is actually paying for<br>Business &amp; Finance · {essay_min} min read</figcaption>
           </div>
         </figure>
       </div>
@@ -377,7 +377,7 @@ def build_home():
           <span class="rail-item__n">01</span>
           <span>
             <span class="rail-item__title">What a fan is actually paying for</span>
-            <span class="rail-item__cat">Business &amp; Finance — 5 min</span>
+            <span class="rail-item__cat">Business &amp; Finance — {essay_min} min</span>
           </span>
         </a>
         <a class="rail-item" href="guides.html">
@@ -450,7 +450,7 @@ def build_home():
           </div>
           <div class="lead__actions">
             <a class="btn btn--wine" href="article.html">Read the essay <span class="arw">→</span></a>
-            <span class="lead__read">5 min read</span>
+            <span class="lead__read">{essay_min} min read</span>
           </div>
         </div>
       </div>
@@ -507,10 +507,8 @@ def build_category(c):
     if c["published"]:
         cards = []
         for p in c["published"]:
-            meta = p["meta"]
-            if p["href"] in ARTICLES_BY_FILE:
-                art = ARTICLES_BY_FILE[p["href"]]
-                meta = [art["format"], f"{article_minutes(art['body_file'])} min read"]
+            art = ARTICLES_BY_FILE[p["href"]]
+            meta = [art["format"], f"{article_minutes(art['body_file'])} min read"]
             if p.get("feature"):
                 pts = "".join(f"<li>{x}</li>" for x in p.get("points", []))
                 cards.append(f'''<a class="cat-feature reveal" href="{p['href']}">
@@ -565,7 +563,6 @@ def build_category(c):
     if c.get("disclosure"):
         disclosure = f'<p class="disclosure reveal"><b>Disclosure</b><span>{c["disclosure"]}</span></p>'
 
-    published_aside = "In this section"
     if c["published"]:
         count = len(c["published"])
         stat = f"{count} article" + ("" if count == 1 else "s")
@@ -1025,7 +1022,7 @@ def build_article(a):
   </section>
 '''
     write(a["file"], shell(
-        f"{a['title_plain']} — Nightshift",
+        f"{plain_title(a['title'])} — Nightshift",
         a["description"],
         f"{a['section_slug']}.html", body, og_type="article", progress=True))
 
